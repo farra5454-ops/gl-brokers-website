@@ -99,12 +99,27 @@
 <section id="quick-answer">
   <div class="wrap">
     <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+      <div style="display:flex;flex-direction:column;gap:24px;">
+      <div class="card" id="wc-gc-calc" style="background:#eef2f9;border-color:#c9d6ec;border-top:4px solid #d9a835;">
+        <h2 style="font-size:1.3rem;">General Contractor Workers' Comp Estimate</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p style="margin:0;">Enter annual payroll for each type of work your employees do. Leave a box empty if it doesn't apply.</p>
+        <label for="gc-p5606" style="display:block;font-weight:600;margin:12px 0 6px;">Code 5606: project managers &amp; superintendents ($0.85)</label><div style="display:flex;align-items:center;gap:8px;"><span style="font-weight:600;">$</span><input id="gc-p5606" data-rate="0.85" type="text" inputmode="decimal" autocomplete="off" placeholder="0" style="flex:1;min-width:0;padding:10px 12px;font-size:1.05rem;border:1px solid #c9d6ec;background:#fff;border-radius:8px;font-family:inherit;"></div>
+        <label for="gc-p5403" style="display:block;font-weight:600;margin:12px 0 6px;">Code 5403: commercial carpentry ($4.364)</label><div style="display:flex;align-items:center;gap:8px;"><span style="font-weight:600;">$</span><input id="gc-p5403" data-rate="4.364" type="text" inputmode="decimal" autocomplete="off" placeholder="0" style="flex:1;min-width:0;padding:10px 12px;font-size:1.05rem;border:1px solid #c9d6ec;background:#fff;border-radius:8px;font-family:inherit;"></div>
+        <label for="gc-p5645" style="display:block;font-weight:600;margin:12px 0 6px;">Code 5645: carpentry on 1&ndash;2 family homes ($7.689)</label><div style="display:flex;align-items:center;gap:8px;"><span style="font-weight:600;">$</span><input id="gc-p5645" data-rate="7.689" type="text" inputmode="decimal" autocomplete="off" placeholder="0" style="flex:1;min-width:0;padding:10px 12px;font-size:1.05rem;border:1px solid #c9d6ec;background:#fff;border-radius:8px;font-family:inherit;"></div>
+        <p style="margin:16px 0 4px;">Estimated base premium per year:</p>
+        <p id="gc-result" aria-live="polite" style="font-family:Fraunces,Georgia,serif;font-size:2rem;font-weight:600;color:var(--navy-900);margin:0;">$0.00</p>
+        <p style="font-size:.85rem;color:var(--ink-faint);margin:6px 0 16px;">Based on January 1, 2026 Florida advisory rates per $100 of payroll. This is an estimate only, not a quote, and it assumes each payroll amount qualifies for its code. Your actual price changes with your experience mod, the carrier's minimum premium, uninsured subcontractor costs, and state fees and assessments. Policies starting January 1, 2027 or later will use the new 2027 rates.</p>
+        <a class="btn btn-gold btn-sm btn-arrow-static" href="/contact">Get an Exact Quote</a>
+      </div>
+      <script>(function(){var c=document.getElementById('wc-gc-calc'),ins=c.querySelectorAll('input'),r=document.getElementById('gc-result');function u(){var t=0;ins.forEach(function(i){t+=(parseFloat(i.value.replace(/[^0-9.]/g,''))||0)/100*parseFloat(i.dataset.rate);});r.textContent='$'+t.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}ins.forEach(function(i){i.addEventListener('input',u);});})();</script>
       <div class="card">
         <h2 style="font-size:1.3rem;">Quick Answer: Do Florida General Contractors Need Workers' Compensation Insurance?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p style="border-left:3px solid var(--gold-500); padding-left:20px;">Yes. Florida construction industry employers generally must carry workers' compensation insurance when they have <strong>one or more employees</strong>, including non-exempt business owners. This requirement applies to general contractors and other businesses performing qualifying construction operations.</p>
         <p>Florida law also places responsibility on contractors to verify that subcontractors have secured workers' compensation coverage for their employees. If a subcontractor has not secured required coverage, the general contractor may become responsible for benefits owed to that subcontractor's injured employees.</p>
         <p>Certain qualifying corporate officers and LLC members may apply for an exemption, subject to Florida's ownership and filing requirements. An exemption is not an insurance policy and does not provide coverage for other employees.</p>
+      </div>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">Which Workers' Compensation Class Codes Apply to Florida General Contractors?</h2>
@@ -185,19 +200,19 @@
         <h2 style="font-size:1.3rem;">What Documentation Should You Collect?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Depending on the subcontractor's situation, documentation may include:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li>A copy of the workers' compensation policy information page.</li><li>Confirmation from the Florida Division of Workers' Compensation Proof of Coverage database.</li><li>A certificate of insurance accompanied by written confirmation from the producer or carrier that coverage is in effect.</li><li>A valid workers' compensation exemption for an eligible business owner.</li><li>For certain employee-leasing arrangements, the required certificate and leased-employee documentation.</li></ul>
+        <ul style="margin:0 0 10px 1.2em;"><li>A copy of the workers' compensation policy information page.</li><li>Confirmation from the Florida Division of Workers' Compensation Proof of Coverage database.</li><li>A certificate of insurance accompanied by written confirmation from the producer or carrier that coverage is in effect.</li><li>A valid workers' compensation exemption for an eligible business owner. Look it up on the Division of Workers' Compensation's exemption search, confirm it hasn't expired, and make sure the person named on it is the person doing the work. An exemption covers only that owner, never the subcontractor's employees.</li><li>For certain employee-leasing arrangements, the required certificate and leased-employee documentation.</li></ul>
         <p>A certificate of insurance shouldn't be collected and forgotten. Coverage should be verified for the relevant project and period of work.</p>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">What Happens If a Subcontractor Doesn't Have Workers' Compensation?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Under Florida Statutes &sect; 440.10, when a contractor sublets part of its contract work, the contractor can be responsible for workers' compensation benefits owed to employees of a subcontractor that failed to secure required coverage.</p>
-        <p>For example, a general contractor hires an uninsured framing subcontractor, and one of the framer's employees is seriously injured on the project. Because the subcontractor hasn't secured the required coverage, the general contractor may become responsible for the benefits required under Florida law.</p>
+        <p>For example, a general contractor hires an uninsured framing subcontractor, and one of the framer's employees is seriously injured on the project. Because the subcontractor hasn't secured the required coverage, the general contractor may become responsible for the benefits required under Florida law: medical care, wage-replacement benefits and, in the worst cases, death benefits. That claim can land on your policy and your experience mod, and if you have no policy, on the business directly.</p>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">How to Protect Your Business</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <ol style="margin:0 0 10px 1.2em;"><li>Verify workers' compensation coverage before subcontractors begin work.</li><li>Obtain and keep the required proof of coverage or valid exemption documentation.</li><li>Track policy expiration dates.</li><li>Request updated documentation when coverage renews.</li><li>Keep subcontractor records organized by project and contract.</li></ol>
+        <ol style="margin:0 0 10px 1.2em;"><li>Verify workers' compensation coverage before subcontractors begin work.</li><li>Obtain and keep the required proof of coverage or valid exemption documentation.</li><li>Track policy expiration dates.</li><li>Request updated documentation when coverage renews.</li><li>Keep subcontractor records organized by project and contract, with each certificate filed next to the invoices and payments for that job.</li><li>Stop paying for new work if a subcontractor's coverage lapses until updated proof is on file.</li></ol>
         <p>Proper documentation helps reduce coverage disputes and makes the audit process easier.</p>
       </div>
     </div>
@@ -212,7 +227,8 @@
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Workers' compensation is commonly issued on estimated annual payroll. After the policy period ends, the carrier audits your actual operations and payroll. For general contractors, the audit can involve more than employee payroll. The auditor may review:</p>
         <ul style="margin:0 0 10px 1.2em;"><li>Employee payroll records.</li><li>Employee job duties and classifications.</li><li>Subcontractor payments.</li><li>Certificates and proof of subcontractor coverage.</li><li>Workers' compensation exemptions.</li><li>General ledgers and job-cost reports.</li><li>Records identifying the work performed by each subcontractor.</li></ul>
-        <p>If you used subcontractors without the required proof of coverage, the carrier may include additional exposure in the audit, subject to the applicable rules and documentation. Keep organized records throughout the policy year rather than waiting for the carrier to ask.</p>
+        <p>If you used subcontractors without the required proof of coverage, the carrier may include additional exposure in the audit, subject to the applicable rules and documentation.</p>
+        <p><strong>How subcontractor invoices are handled:</strong> the auditor matches every payment to a subcontractor against the proof of coverage in your file for the dates worked. Payments to insured subs are left out. Payments to uninsured subs are typically treated as your payroll and charged at the rate for the work they performed. If invoices separate labor from materials, the labor portion may be used; if they don't, the auditor may charge on the full amount. Ask subs for invoices that show labor and materials separately, and keep organized records throughout the policy year rather than waiting for the carrier to ask.</p>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">How Much Does Workers' Compensation Cost for a Florida General Contractor?</h2>
