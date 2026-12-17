@@ -96,10 +96,10 @@
   </div>
 </section>
 
-<section id="quick-answer">
+<style>.gc-2col{columns:2;column-gap:40px}.gc-2col li{break-inside:avoid}@media(max-width:760px){.gc-2col{columns:1}.gc-ex td,.gc-ex th{padding:9px 6px;font-size:.86rem}}.gc-full{margin-bottom:26px}.gc-col>.card:last-child{flex:1}.gc-ex td,.gc-ex th{padding:10px 12px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;border-bottom:1px solid #d6dfee}.gc-ex th{background:var(--navy-900);color:#fff;font-weight:600}.gc-ex th:first-child{border-radius:8px 0 0 0}.gc-ex th:last-child{border-radius:0 8px 0 0}.gc-ex tr.tot td{background:#fff6dd;font-weight:700;border-bottom:none;color:var(--navy-900)}</style>
+<section id="estimate">
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div style="display:flex;flex-direction:column;gap:24px;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card" id="wc-gc-calc" style="background:#eef2f9;border-color:#c9d6ec;border-top:4px solid #d9a835;">
         <h2 style="font-size:1.3rem;">General Contractor Workers' Comp Estimate</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -113,6 +113,23 @@
         <a class="btn btn-gold btn-sm btn-arrow-static" href="/contact">Get an Exact Quote</a>
       </div>
       <script>(function(){var c=document.getElementById('wc-gc-calc'),ins=c.querySelectorAll('input'),r=document.getElementById('gc-result');function u(){var t=0;ins.forEach(function(i){t+=(parseFloat(i.value.replace(/[^0-9.]/g,''))||0)/100*parseFloat(i.dataset.rate);});r.textContent='$'+t.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}ins.forEach(function(i){i.addEventListener('input',u);});})();</script>
+      <div class="card" style="background:#eef2f9;border-color:#c9d6ec;">
+        <h2 style="font-size:1.3rem;">Example of How Workers' Compensation Premium Is Calculated</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Rates are a cost per $100 of payroll. This illustration uses the 2026 Florida advisory rates for three common codes, with $100,000 of payroll in each. It is not a quote or a recommendation to assign payroll to these classifications.</p>
+        <table class="gc-ex" style="width:100%;border-collapse:separate;border-spacing:0;margin:6px 0 16px;font-size:.95rem;background:#fff;border-radius:8px;"><thead><tr><th style="text-align:left;">Code</th><th>Payroll</th><th>Rate</th><th>Premium</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>5606</strong></td><td>$100,000</td><td>$0.85</td><td>$850</td></tr><tr><td style="text-align:left;"><strong>5403</strong></td><td>$100,000</td><td>$4.364</td><td>$4,364</td></tr><tr><td style="text-align:left;"><strong>5645</strong></td><td>$100,000</td><td>$7.689</td><td>$7,689</td></tr><tr class="tot"><td style="text-align:left;">Total</td><td>$300,000</td><td></td><td>$12,903</td></tr></tbody></table>
+        <p>The same $300,000 of payroll would be about <strong>$2,550</strong> if it all qualified for 5606, or <strong>$23,067</strong> if it were all 5645 carpentry. That&rsquo;s why employee duties and correct classification matter so much.</p>
+        <p>Try your own payroll numbers in the estimator.</p>
+        <p style="font-size:.9rem;color:var(--ink-faint);">Actual premium may differ after underwriting, experience modification, policy charges and the final audit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quick-answer" class="alt">
+  <div class="wrap">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Quick Answer: Do Florida General Contractors Need Workers' Compensation Insurance?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -120,7 +137,14 @@
         <p>Florida law also places responsibility on contractors to verify that subcontractors have secured workers' compensation coverage for their employees. If a subcontractor has not secured required coverage, the general contractor may become responsible for benefits owed to that subcontractor's injured employees.</p>
         <p>Certain qualifying corporate officers and LLC members may apply for an exemption, subject to Florida's ownership and filing requirements. An exemption is not an insurance policy and does not provide coverage for other employees.</p>
       </div>
+      <div class="card">
+        <h2 style="font-size:1.3rem;">Do Florida General Contractors Need Workers' Compensation With Only One Employee?</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Generally, yes. Florida's construction industry coverage requirement applies to employers with one or more employees, including non-exempt business owners. That's different from the threshold for many non-construction businesses, which is four or more employees.</p>
+        <p>Corporate officers and LLC members who want an exemption must meet the eligibility requirements and properly file it with the Florida Division of Workers' Compensation. Verify your business's legal structure, ownership, employee count and exemption status rather than assume an owner or member is automatically excluded.</p>
       </div>
+      </div>
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Which Workers' Compensation Class Codes Apply to Florida General Contractors?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -128,38 +152,10 @@
         <table style="width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:.95rem;"><thead><tr><th style="text-align:left;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Code</th><th style="text-align:left;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Description</th><th style="text-align:right;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">2026 rate</th></tr></thead><tbody><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>5606</strong></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);">Contractor: Project Manager, Construction Executive, Construction Manager or Construction Superintendent</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$0.85</td></tr><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>5403</strong></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);">Carpentry NOC</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$4.364</td></tr><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>5645</strong></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);">Carpentry: Detached One or Two Family Dwellings</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$7.689</td></tr></tbody></table>
         <p>Rates are 2026 Florida advisory rates per $100 of payroll. These are examples, not a complete classification schedule for every general contractor. The correct classification depends on the actual operations, employee duties, project type and applicable classification rules.</p>
         <p>Florida approved an average 7.4% decrease for policies starting on or after January 1, 2027. We'll update these rates once the 2027 figures are confirmed.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="section-head reveal"><h2>Understanding General Contractor Class Codes</h2><p>What each example code covers, and why job duties decide the classification, not job titles.</p></div>
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Class Code 5606: Construction Project Managers and Supervisors</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Class Code 5606 is associated with qualifying contractor project managers, construction executives, construction managers and construction superintendents. It may apply to certain employees whose duties involve supervising and managing construction projects.</p>
-        <p>A job title alone does not establish eligibility. The employee's actual responsibilities and the applicable classification rules must be reviewed. A project manager who mainly coordinates schedules, oversees subcontractors and manages operations may be classified differently from an employee who regularly performs physical construction work.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Class Code 5403: Carpentry NOC</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Class Code 5403 applies to qualifying carpentry operations not otherwise classified under a more specific classification. A general contractor whose employees perform carpentry may need to consider this code, depending on the actual work and the applicable rules.</p>
-        <p>Examples can include framing, wood construction and other qualifying carpentry activities. See our <a href="/wc-contractor-class-codes/framing-contractor">framing contractors workers' comp</a> page for more on carpentry classifications.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Class Code 5645: Carpentry for Detached One or Two Family Dwellings</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Class Code 5645 applies to qualifying carpentry work on detached one- or two-family dwellings. The type of building and the work performed matter.</p>
-        <p>It should not be used as a general classification for all residential construction or all general contractor employees.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Why Correct Classifications Matter</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <h3 style="font-size:1.08rem;margin:20px 0 8px;">Why Correct Classifications Matter</h3>
         <p>Using an incorrect classification can create problems when the policy starts and again at the annual premium audit.</p>
         <p>If payroll is assigned to a classification that doesn't match the work being performed, the carrier may require corrections and additional premium. An incorrect classification can also cause a business to pay more than necessary. The best approach is to review employee duties and construction operations before the policy is issued.</p>
+      </div>
       </div>
     </div>
   </div>
@@ -167,19 +163,31 @@
 
 <section>
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div class="card">
+    <div class="section-head reveal"><h2>Understanding General Contractor Class Codes</h2><p>What each example code covers, and why job duties decide the classification, not job titles.</p></div>
+    <div class="card gc-full reveal">
         <h2 style="font-size:1.3rem;">How Are General Contractor Employees Classified for Workers' Compensation?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>A general contracting company may have several types of employees working across multiple projects. Their classifications should reflect the operations they actually perform:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li><strong>Project managers:</strong> coordinate projects, manage schedules and oversee construction operations.</li><li><strong>Construction superintendents:</strong> supervise job-site activities and coordinate trades.</li><li><strong>Working foremen:</strong> may supervise crews while also performing physical construction work.</li><li><strong>Carpenters:</strong> perform qualifying carpentry operations.</li><li><strong>Construction laborers:</strong> physical construction work, material handling and job-site support.</li><li><strong>Office employees:</strong> qualifying clerical duties away from construction operations.</li></ul>
+        <ul class="gc-2col" style="margin:0 0 10px 1.2em;"><li><strong>Project managers:</strong> coordinate projects, manage schedules and oversee construction operations.</li><li><strong>Construction superintendents:</strong> supervise job-site activities and coordinate trades.</li><li><strong>Working foremen:</strong> may supervise crews while also performing physical construction work.</li><li><strong>Carpenters:</strong> perform qualifying carpentry operations.</li><li><strong>Construction laborers:</strong> physical construction work, material handling and job-site support.</li><li><strong>Office employees:</strong> qualifying clerical duties away from construction operations.</li></ul>
         <p>These are not automatic classification assignments. Employees who perform multiple duties or hands-on construction work may need a more detailed review. Don't assume every employee can be placed under the lowest-rated supervisory classification because the business is run by a project manager or superintendent.</p>
       </div>
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
-        <h2 style="font-size:1.3rem;">Do Florida General Contractors Need Workers' Compensation With Only One Employee?</h2>
+        <h2 style="font-size:1.3rem;">Class Code 5606: Construction Project Managers and Supervisors</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Generally, yes. Florida's construction industry coverage requirement applies to employers with one or more employees, including non-exempt business owners. That's different from the threshold for many non-construction businesses, which is four or more employees.</p>
-        <p>Corporate officers and LLC members who want an exemption must meet the eligibility requirements and properly file it with the Florida Division of Workers' Compensation. Verify your business's legal structure, ownership, employee count and exemption status rather than assume an owner or member is automatically excluded.</p>
+        <p>Class Code 5606 is associated with qualifying contractor project managers, construction executives, construction managers and construction superintendents. It may apply to certain employees whose duties involve supervising and managing construction projects.</p>
+        <p>A job title alone does not establish eligibility. The employee's actual responsibilities and the applicable classification rules must be reviewed. A project manager who mainly coordinates schedules, oversees subcontractors and manages operations may be classified differently from an employee who regularly performs physical construction work.</p>
+        <p><strong>Example:</strong> a superintendent who manages three job sites through on-site foremen and subcontractors may qualify for 5606. A superintendent who spends the day running a framing crew generally doesn't, because their payroll follows the crew's carpentry code.</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.3rem;">Class Codes 5403 and 5645: Carpentry</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <h3 style="font-size:1.08rem;margin:0 0 8px;">Code 5403: Carpentry NOC</h3>
+        <p>Class Code 5403 applies to qualifying carpentry operations not otherwise classified under a more specific classification. A general contractor whose employees perform carpentry may need to consider this code, depending on the actual work and the applicable rules.</p>
+        <p>Examples can include framing, wood construction and other qualifying carpentry activities. See our <a href="/wc-contractor-class-codes/framing-contractor">framing contractors workers' comp</a> page for more on carpentry classifications.</p>
+        <h3 style="font-size:1.08rem;margin:20px 0 8px;">Code 5645: Detached One or Two Family Dwellings</h3>
+        <p>Class Code 5645 applies to qualifying carpentry work on detached one- or two-family dwellings. The type of building and the work performed matter.</p>
+        <p>It should not be used as a general classification for all residential construction or all general contractor employees.</p>
       </div>
     </div>
   </div>
@@ -188,20 +196,14 @@
 <section class="alt">
   <div class="wrap">
     <div class="section-head reveal"><h2>Do General Contractors Have to Verify Workers' Compensation for Subcontractors?</h2><p>Yes. This is one of the most important responsibilities for a Florida general contractor.</p></div>
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Subcontractors General Contractors Commonly Hire</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>General contractors regularly hire subcontractors for specialized work, including:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li>Roofing and roof installation</li><li>Electrical wiring and electrical work</li><li>Plumbing</li><li>Heating and air conditioning</li><li>Framing and carpentry</li><li>Concrete and masonry</li><li>Drywall and interior finishing</li><li>Painting</li><li>Flooring installation</li><li>Landscaping and site preparation</li></ul>
+        <ul class="gc-2col" style="margin:0 0 10px 1.2em;"><li>Roofing and roof installation</li><li>Electrical wiring and electrical work</li><li>Plumbing</li><li>Heating and air conditioning</li><li>Framing and carpentry</li><li>Concrete and masonry</li><li>Drywall and interior finishing</li><li>Painting</li><li>Flooring installation</li><li>Landscaping and site preparation</li></ul>
         <p>A subcontractor is responsible for securing workers' compensation for its own employees. Florida law also requires the contractor to obtain evidence that the subcontractor has secured the required coverage, so verification belongs before the subcontractor begins work. See how this works for <a href="/wc-contractor-class-codes/roofing-contractor">roofing contractors</a>, one of the most common subcontracted trades.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">What Documentation Should You Collect?</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Depending on the subcontractor's situation, documentation may include:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li>A copy of the workers' compensation policy information page.</li><li>Confirmation from the Florida Division of Workers' Compensation Proof of Coverage database.</li><li>A certificate of insurance accompanied by written confirmation from the producer or carrier that coverage is in effect.</li><li>A valid workers' compensation exemption for an eligible business owner. Look it up on the Division of Workers' Compensation's exemption search, confirm it hasn't expired, and make sure the person named on it is the person doing the work. An exemption covers only that owner, never the subcontractor's employees.</li><li>For certain employee-leasing arrangements, the required certificate and leased-employee documentation.</li></ul>
-        <p>A certificate of insurance shouldn't be collected and forgotten. Coverage should be verified for the relevant project and period of work.</p>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">What Happens If a Subcontractor Doesn't Have Workers' Compensation?</h2>
@@ -215,13 +217,15 @@
         <ol style="margin:0 0 10px 1.2em;"><li>Verify workers' compensation coverage before subcontractors begin work.</li><li>Obtain and keep the required proof of coverage or valid exemption documentation.</li><li>Track policy expiration dates.</li><li>Request updated documentation when coverage renews.</li><li>Keep subcontractor records organized by project and contract, with each certificate filed next to the invoices and payments for that job.</li><li>Stop paying for new work if a subcontractor's coverage lapses until updated proof is on file.</li></ol>
         <p>Proper documentation helps reduce coverage disputes and makes the audit process easier.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+      </div>
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
+      <div class="card">
+        <h2 style="font-size:1.3rem;">What Documentation Should You Collect?</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Depending on the subcontractor's situation, documentation may include:</p>
+        <ul style="margin:0 0 10px 1.2em;"><li>A copy of the workers' compensation policy information page.</li><li>Confirmation from the Florida Division of Workers' Compensation Proof of Coverage database.</li><li>A certificate of insurance accompanied by written confirmation from the producer or carrier that coverage is in effect.</li><li>A valid workers' compensation exemption for an eligible business owner. Look it up on the Division of Workers' Compensation's exemption search, confirm it hasn't expired, and make sure the person named on it is the person doing the work. An exemption covers only that owner, never the subcontractor's employees.</li><li>For certain employee-leasing arrangements, the required certificate and leased-employee documentation.</li></ul>
+        <p>A certificate of insurance shouldn't be collected and forgotten. Coverage should be verified for the relevant project and period of work.</p>
+      </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">How Does a Workers' Compensation Premium Audit Affect General Contractors?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -230,19 +234,20 @@
         <p>If you used subcontractors without the required proof of coverage, the carrier may include additional exposure in the audit, subject to the applicable rules and documentation.</p>
         <p><strong>How subcontractor invoices are handled:</strong> the auditor matches every payment to a subcontractor against the proof of coverage in your file for the dates worked. Payments to insured subs are left out. Payments to uninsured subs are typically treated as your payroll and charged at the rate for the work they performed. If invoices separate labor from materials, the labor portion may be used; if they don't, the auditor may charge on the full amount. Ask subs for invoices that show labor and materials separately, and keep organized records throughout the policy year rather than waiting for the carrier to ask.</p>
       </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">How Much Does Workers' Compensation Cost for a Florida General Contractor?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>There's no single price for every general contracting business. Premium depends on:</p>
         <ul style="margin:0 0 10px 1.2em;"><li>Annual payroll.</li><li>Employee classifications.</li><li>Subcontractor exposure.</li><li>Experience Modification Factor, when applicable.</li><li>Claims history.</li><li>Insurance company underwriting requirements.</li><li>Applicable credits, debits, assessments and other policy charges.</li></ul>
         <p>The type of work performed can make a substantial difference in the cost of coverage.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Example of How Workers' Compensation Premium Is Calculated</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Rates are expressed as a cost per $100 of payroll. This illustration uses the 2026 Florida advisory rates above. It is not a quote or a recommendation to assign payroll to these classifications.</p>
-        <table style="width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:.95rem;"><thead><tr><th style="text-align:left;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Code</th><th style="text-align:right;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Payroll</th><th style="text-align:right;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Rate</th><th style="text-align:right;white-space:nowrap;padding:10px 8px;border-bottom:2px solid var(--line);">Premium</th></tr></thead><tbody><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">5606</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$100,000</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$0.85</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$850</td></tr><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">5403</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$100,000</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$4.364</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$4,364</td></tr><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">5645</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$100,000</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$7.689</td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;">$7,689</td></tr><tr><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>Total</strong></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>$300,000</strong></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"></td><td style="padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"><strong>$12,903</strong></td></tr></tbody></table>
-        <p>This shows why employee duties and correct classification matter. Actual premium may differ after underwriting, experience modification, policy charges and the final audit.</p>
       </div>
       <div class="card">
         <h2 style="font-size:1.3rem;">What Can General Contractors Do to Help Control Workers' Compensation Costs?</h2>
@@ -256,7 +261,7 @@
 
 <section class="alt">
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">What Are the Most Common Workers' Compensation Risks for General Contractors?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -269,7 +274,7 @@
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Workers' compensation provides benefits to eligible employees who suffer work-related injuries or occupational illnesses. Depending on the circumstances and Florida law, benefits may include:</p>
         <ul style="margin:0 0 10px 1.2em;"><li>Medical treatment related to the covered workplace injury.</li><li>Authorized medical care and rehabilitation.</li><li>Temporary disability benefits when an employee can't work or has reduced earning capacity.</li><li>Permanent impairment benefits when applicable.</li><li>Death benefits for eligible dependents in qualifying cases.</li></ul>
-        <p>Policies also generally include employer's liability coverage, subject to policy terms, conditions and exclusions.</p>
+        <p>Benefits are paid regardless of who was at fault, and in exchange an injured employee generally can't sue the employer over the injury. Policies also generally include employer's liability coverage, subject to policy terms, conditions and exclusions.</p>
         <p>Workers' compensation primarily addresses covered employee injuries, while <a href="/gl-contractor-class-codes/general-contractor">general liability for general contractors</a> is designed for certain third-party bodily injury and property damage claims. Most general contractors review both. Learn more on our <a href="/insurance/workers-compensation">Florida workers' compensation</a> page.</p>
       </div>
     </div>
@@ -278,22 +283,17 @@
 
 <section>
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div class="card">
+    <div class="card gc-full reveal">
         <h2 style="font-size:1.3rem;">How GL Brokers Helps Florida General Contractors Find Workers' Compensation Coverage</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>General contractors need an insurance program that reflects how their business actually operates. A company managing subcontractors on commercial projects may have very different needs from a small residential contractor performing hands-on carpentry. GL Brokers helps Florida general contractors compare coverage based on their actual operations, employee duties, payroll and subcontractor exposure. We can help you review:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li>The types of construction projects your company performs.</li><li>Employee duties and applicable classifications.</li><li>Estimated annual payroll.</li><li>Subcontractor arrangements and documentation.</li><li>Claims history and experience modification.</li><li>Available insurance company options.</li></ul>
+        <ul class="gc-2col" style="margin:0 0 10px 1.2em;"><li>The types of construction projects your company performs.</li><li>Employee duties and applicable classifications.</li><li>Estimated annual payroll.</li><li>Subcontractor arrangements and documentation.</li><li>Claims history and experience modification.</li><li>Available insurance company options.</li></ul>
         <p>Our goal is to help you understand your options and obtain a policy that accurately reflects your business operations. Working in another trade? See <a href="/wc-contractor-class-codes/">workers' comp by contractor trade</a>.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Looking for Workers' Compensation for Your Florida General Contracting Business?</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <h3 style="font-size:1.08rem;margin:20px 0 8px;">Looking for Workers' Compensation for Your Florida General Contracting Business?</h3>
         <p>Whether you manage residential construction, commercial projects, renovations or multiple trades, the right policy starts with understanding how your business operates.</p>
         <p>Contact GL Brokers to discuss your business and request a workers' compensation quote, or speak with a licensed insurance agent today.</p>
         <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;"><a class="btn btn-gold btn-sm btn-arrow-static" href="/contact">Request a Quote</a><a class="btn btn-outline btn-sm" href="tel:+12398982323" style="color:var(--navy-900);border-color:var(--navy-900);background:transparent;">Call 239 898-2323</a></div>
       </div>
-    </div>
   </div>
 </section>
 
