@@ -96,10 +96,10 @@
   </div>
 </section>
 
-<section id="quick-answer">
+<style>.gc-2col{columns:2;column-gap:40px}.gc-2col li{break-inside:avoid}@media(max-width:760px){.gc-2col{columns:1}.gc-ex td,.gc-ex th{padding:9px 6px;font-size:.86rem}}.gc-full{margin-bottom:26px}.gc-col>.card:last-child{flex:1}.gc-ex td,.gc-ex th{padding:10px 12px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;border-bottom:1px solid #d6dfee}.gc-ex th{background:var(--navy-900);color:#fff;font-weight:600}.gc-ex th:first-child{border-radius:8px 0 0 0}.gc-ex th:last-child{border-radius:0 8px 0 0}.gc-ex tr.tot td{background:#fff6dd;font-weight:700;border-bottom:none;color:var(--navy-900)}</style><style>@media(max-width:760px){.gc-ex th{white-space:normal}.gc-ex td,.gc-ex th{padding:9px 5px}}</style>
+<section id="estimate">
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div>
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card" id="wc-5551-calc" style="background:#eef2f9;border-color:#c9d6ec;border-top:4px solid #d9a835;">
         <h2 style="font-size:1.3rem;">Roofing Workers' Comp Estimate: Class Code 5551</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -115,7 +115,22 @@
         <a class="btn btn-gold btn-sm btn-arrow-static" href="/contact">Get an Exact Quote</a>
       </div>
       <script>(function(){var i=document.getElementById('calc-payroll'),r=document.getElementById('calc-result'),m=document.getElementById('calc-math'),RATE=6.752,f=function(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});};i.addEventListener('input',function(){var p=parseFloat(i.value.replace(/[^0-9.]/g,''))||0,prem=p/100*RATE;r.textContent='$'+f(prem,2);m.textContent='$'+f(p,0)+' \u00f7 100 \u00d7 $6.752 = $'+f(prem,2);});})();</script>
-      <div class="card" style="margin-top:24px;">
+      <div class="card" style="background:#eef2f9;border-color:#c9d6ec;">
+        <h2 style="font-size:1.3rem;">Example of How Roofing Workers' Comp Premium Is Calculated</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Class Code 5551 is rated per $100 of payroll. Here&rsquo;s the 2026 Florida rate of $6.752 at three payroll levels.</p>
+        <table class="gc-ex" style="width:100%;border-collapse:separate;border-spacing:0;margin:6px 0 16px;font-size:.95rem;background:#fff;border-radius:8px;"><thead><tr><th style="text-align:left;">Roofing payroll</th><th>Rate</th><th>Base premium</th></tr></thead><tbody><tr><td style="text-align:left;">$100,000</td><td>$6.752</td><td>$6,752</td></tr><tr><td style="text-align:left;">$250,000</td><td>$6.752</td><td>$16,880</td></tr><tr class="tot"><td style="text-align:left;">$500,000</td><td>$6.752</td><td>$33,760</td></tr></tbody></table>
+        <p>Every <strong>$10,000</strong> of roofing payroll adds about <strong>$675</strong> in base premium. Payroll for qualifying clerical office staff is rated under a much lower code, which is why splitting payroll correctly between field and office matters.</p>
+        <p style="font-size:.9rem;color:var(--ink-faint);">An illustration, not a quote. Experience mod, minimum premium, fees and the final audit change the actual price.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quick-answer" class="alt">
+  <div class="wrap">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="card">
         <h2 style="font-size:1.3rem;">Quick Answer</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p style="border-left:3px solid var(--gold-500); padding-left:20px;">Roofing is a construction-industry classification in Florida, so a roofing company must carry workers' comp once it has <strong>one employee</strong>. The main NCCI classification is Class Code 5551, Roofing &mdash; All Kinds &amp; Drivers. Operating without coverage risks a stop-work order and a penalty of twice the premium that should have been paid (at least $1,000), plus $1,000 for each day the business keeps working under the order.</p>
@@ -123,8 +138,6 @@
         <ul style="margin:0 0 10px 1.2em;"><li>annual roofing payroll;</li><li>the class codes that apply to each employee's actual duties;</li><li>your experience modification factor, when one applies;</li><li>claims history and safety practices;</li><li>subcontractor payments and proof of their coverage;</li><li>the carrier and policy terms.</li></ul>
         <p>Don't assume an employee, subcontractor or owner automatically qualifies for a separate or lower-rated code. Actual job duties and NCCI classification rules decide how payroll is assigned.</p>
       </div>
-      </div>
-      <div>
       <div class="card">
         <h2 style="font-size:1.3rem;">What NCCI Classification and Rate Cover Roofing Work in Florida?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -132,22 +145,22 @@
         <p>Some employees may qualify for lower-rated codes, but only when their actual duties meet NCCI rules: strictly clerical office staff who are physically separated from the roofing work may be rated under 8810, and management-level supervisors who don't run crews may be rated under 5606 (&ldquo;Contractor &mdash; Project Manager, Construction Executive, Construction Manager or Construction Superintendent&rdquo;, $0.85 per $100). Keeping their payroll records separate is what makes those splits stand up at audit.</p>
         <p style="font-size:.9rem;color:var(--ink-faint);">Florida approved an average 7.4% workers' comp rate decrease for policies starting on or after January 1, 2027. Individual class codes change by different amounts, and we'll update the 5551 rate here once the 2027 rate is confirmed.</p>
       </div>
-      <div class="card" style="margin-top:24px;">
+    </div>
+    <div style="height:26px"></div>
+    <div class="card gc-full reveal">
         <h2 style="font-size:1.3rem;">What Benefits Does Workers' Comp Provide for an Injured Roofer?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Workers' comp pays benefits for covered work-related injuries and occupational illnesses. Depending on the injury and Florida law, that can include:</p>
-        <ul style="margin:0 0 10px 1.2em;"><li>medical treatment, hospital care and prescriptions;</li><li>physical therapy and rehabilitation;</li><li>partial wage replacement while the roofer can't work;</li><li>permanent impairment benefits;</li><li>death benefits for eligible dependents.</li></ul>
+        <ul class="gc-2col" style="margin:0 0 10px 1.2em;"><li>medical treatment, hospital care and prescriptions;</li><li>physical therapy and rehabilitation;</li><li>partial wage replacement while the roofer can't work;</li><li>permanent impairment benefits;</li><li>death benefits for eligible dependents.</li></ul>
         <p>It's a no-fault system: an injured employee doesn't have to prove the employer was negligent to receive benefits for a covered workplace injury.</p>
       </div>
-      </div>
-    </div>
   </div>
 </section>
 
-<section id="ncci-5551" class="alt">
+<section id="ncci-5551">
   <div class="wrap">
     <div class="section-head reveal"><h2>NCCI Class Code 5551: What Florida Roofing Contractors Should Know</h2><p>Six common questions about how roofing payroll is classified, and what happens at audit when it isn't.</p></div>
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">What Exactly Does NCCI Class Code 5551 Cover?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -178,15 +191,16 @@
         <h2 style="font-size:1.3rem;">What Happens When Payroll Is Assigned to the Wrong Classification?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>It usually comes out at the premium audit. Under NCCI's Basic Manual, construction classifications can be corrected at any point during the policy or at audit, so if an auditor finds roofing payroll reported under a lower-rated code like 8810 or 5606, it gets moved to 5551 and the contractor is billed the additional premium. It works the other way too: an overcharge from a wrong classification is corrected back to the start of the policy. If a contractor doesn't keep separate payroll records for different kinds of work, the payroll is assigned to the highest-rated code that applies, which for most roofers is 5551, and payments to uninsured subcontractors are charged as if your own crew did the work. And under Florida Statutes &sect; 440.381, an employer who intentionally underpays premium by misrepresenting payroll or employee duties can owe a penalty of 10 times the premium difference, plus attorney's fees.</p>
+        <p><strong>Tip:</strong> review your classifications with your agent at every renewal, especially if your crew has started taking on different kinds of work.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="roofing-subcontractors">
+<section id="roofing-subcontractors" class="alt">
   <div class="wrap">
     <div class="section-head reveal"><h2>Roofing Subcontractors and Workers' Comp in Florida</h2><p>How subcontracted roofing work is covered, what it costs you at audit when it isn't, and the paperwork that protects you.</p></div>
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Do Roofing Subcontractors Need Their Own Workers' Compensation?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -222,14 +236,15 @@
         <h2 style="font-size:1.3rem;">Does a 1099 Agreement Automatically Make Someone an Independent Contractor?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>No. A 1099 is a tax form, and a signed &ldquo;independent contractor&rdquo; agreement doesn't change Florida workers' comp law. In construction, Florida Statutes &sect; 440.02 treats a person you pay as a subcontractor as your employee unless they carry their own workers' comp policy or hold a valid exemption, whatever the paperwork calls them. A roofer you pay on a 1099 with neither is counted in your payroll at audit and covered by your policy if he gets hurt. See &ldquo;Can I Use 1099 Roofing Workers Instead of Employees?&rdquo; in the FAQ below for the penalties.</p>
+        <p>When the state or your carrier looks at a worker, they look at the actual working relationship. A roofer paid on a 1099 without their own coverage or a valid exemption is generally treated as your employee for workers&rsquo; comp.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Is Workers' Comp Legally Required for Roofers in Florida?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -244,10 +259,10 @@
   </div>
 </section>
 
-<section id="roofing-safety">
+<section id="roofing-safety" class="alt">
   <div class="wrap">
     <div class="section-head reveal"><h2>What Are the Biggest Safety Risks Roofing Crews Face in Florida?</h2><p>Roofing is one of Florida's most dangerous trades. These four hazards cause most roofing injuries, including storm-restoration work, ladder falls, electrical contact and falling materials. Tap any card for details.</p></div>
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card" style="padding:0;overflow:hidden;">
         <img src="/assets/images/roofing-safety-falls-v2.jpeg" alt="Roofing workers using fall protection on a Florida job site" width="732" height="427" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:732/427;object-fit:cover;">
         <div style="padding:22px 26px 8px;">
@@ -296,9 +311,9 @@
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
       <div class="card">
         <h2 style="font-size:1.3rem;">What Factors Affect Workers' Comp Premiums for Florida Roofers?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>

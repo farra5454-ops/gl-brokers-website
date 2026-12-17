@@ -96,35 +96,63 @@
   </div>
 </section>
 
-<section id="quick-answer">
+<style>.gc-2col{columns:2;column-gap:40px}.gc-2col li{break-inside:avoid}@media(max-width:760px){.gc-2col{columns:1}.gc-ex td,.gc-ex th{padding:9px 6px;font-size:.86rem}}.gc-full{margin-bottom:26px}.gc-col>.card:last-child{flex:1}.gc-ex td,.gc-ex th{padding:10px 12px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;border-bottom:1px solid #d6dfee}.gc-ex th{background:var(--navy-900);color:#fff;font-weight:600}.gc-ex th:first-child{border-radius:8px 0 0 0}.gc-ex th:last-child{border-radius:0 8px 0 0}.gc-ex tr.tot td{background:#fff6dd;font-weight:700;border-bottom:none;color:var(--navy-900)}</style><style>@media(max-width:760px){.gc-ex th{white-space:normal}.gc-ex td,.gc-ex th{padding:9px 5px}}</style>
+<section id="estimate">
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="card" id="wc-0106-calc" style="background:#eef2f9;border-color:#c9d6ec;border-top:4px solid #d9a835;">
+        <h2 style="font-size:1.3rem;">Tree Service Workers' Comp Estimate: Class Code 0106</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <label for="calc-0106" style="display:block;font-weight:600;margin-bottom:8px;">Annual tree-work payroll (climbing, aerial and removal crews)</label>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-weight:600;font-size:1.1rem;">$</span>
+          <input id="calc-0106" type="text" inputmode="decimal" autocomplete="off" placeholder="100,000" style="flex:1;min-width:0;padding:12px 14px;font-size:1.1rem;border:1px solid #c9d6ec;background:#fff;border-radius:8px;font-family:inherit;">
+        </div>
+        <p style="margin:16px 0 4px;">Estimated base premium per year:</p>
+        <p id="calc-0106-result" aria-live="polite" style="font-family:Fraunces,Georgia,serif;font-size:2rem;font-weight:600;color:var(--navy-900);margin:0;">$0.00</p>
+        <p id="calc-0106-math" style="font-size:.9rem;color:var(--ink-faint);margin:4px 0 14px;">Payroll &divide; 100 &times; $6.089</p>
+        <p style="font-size:.85rem;color:var(--ink-faint);margin:0 0 16px;">Based on the January 1, 2026 Florida rate for Code 0106 of $6.089 per $100 of payroll, with a $769 minimum premium. This is an estimate only, not a quote. Your actual price changes with your experience mod, ground-crew payroll in other codes, and state fees and assessments. Policies starting January 1, 2027 or later will use the new 2027 rate.</p>
+        <a class="btn btn-gold btn-sm btn-arrow-static" href="/contact">Get an Exact Quote</a>
+      </div>
+      <script>(function(){var i=document.getElementById('calc-0106'),r=document.getElementById('calc-0106-result'),m=document.getElementById('calc-0106-math'),RATE=6.089,MIN=769,f=function(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});};i.addEventListener('input',function(){var p=parseFloat(i.value.replace(/[^0-9.]/g,''))||0,prem=p/100*RATE,low=p>0&&prem<MIN;r.textContent='$'+f(low?MIN:prem,2);m.textContent='$'+f(p,0)+' \u00f7 100 \u00d7 $6.089 = $'+f(prem,2)+(low?' (below the $769 minimum premium)':'');});})();</script>
+      <div class="card" style="background:#eef2f9;border-color:#c9d6ec;">
+        <h2 style="font-size:1.3rem;">Example of How Tree Service Workers' Comp Premium Is Calculated</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Class Code 0106 is rated per $100 of payroll. Here&rsquo;s the 2026 Florida rate of $6.089 at three payroll levels.</p>
+        <table class="gc-ex" style="width:100%;border-collapse:separate;border-spacing:0;margin:6px 0 16px;font-size:.95rem;background:#fff;border-radius:8px;"><thead><tr><th style="text-align:left;">Tree-work payroll</th><th>Rate</th><th>Base premium</th></tr></thead><tbody><tr><td style="text-align:left;">$100,000</td><td>$6.089</td><td>$6,089</td></tr><tr><td style="text-align:left;">$250,000</td><td>$6.089</td><td>$15,223</td></tr><tr class="tot"><td style="text-align:left;">$500,000</td><td>$6.089</td><td>$30,445</td></tr></tbody></table>
+        <p>Every <strong>$10,000</strong> of climbing and aerial payroll adds about <strong>$609</strong> in base premium. Ground-level landscape work is rated under a lower code, which is why tracking who climbs and who stays on the ground matters at audit.</p>
+        <p style="font-size:.9rem;color:var(--ink-faint);">An illustration, not a quote. The $769 minimum premium, experience mod, fees and the final audit change the actual price.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quick-answer" class="alt">
+  <div class="wrap">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
         <h2 style="font-size:1.3rem;">Quick Answer</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p style="border-left:3px solid var(--gold-500); padding-left:20px;">Tree service is treated as a non-construction trade under Florida law, so coverage becomes mandatory once a company has four or more employees, full-time or part-time combined, rather than the one-employee threshold construction trades face. Climbing and aerial work is rated under NCCI Class Code 0106 at $6.089 per $100 of payroll (effective January 1, 2026, minimum premium $769); ground-level landscape work falls under the lower-rated Code 0042 at $4.144 instead, and because 0042 is on Florida's list of construction classifications, landscaping work brings the one-employee construction rule into play.</p>
       </div>
       <div class="card">
-        <h2 style="font-size:1.3rem;">Which NCCI Class Code and Rate Applies to Florida Tree Service Companies?</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Tree service crews in Florida are rated under NCCI Class Code 0106, &ldquo;Tree Pruning, Spraying, Repairing &mdash; All Operations &amp; Drivers.&rdquo; It covers climbing, cutting, pruning, spraying, and removal work performed with hand tools, chainsaws, or mechanical equipment, whether crews are working from the ground, a ladder, or an aerial bucket, and it extends to the drivers who support that work. The Florida advisory rate for Code 0106 is $6.089 per $100 of payroll, effective January 1, 2026, with a minimum premium of $769. That's meaningfully higher than Code 0042, &ldquo;Landscape Gardening &amp; Drivers,&rdquo; which covers ground-level lawn and garden work at a Florida advisory rate of $4.144 per $100 of payroll, because climbing and aerial work carry more injury risk than mowing and planting. Premium is calculated by dividing payroll by 100, multiplying by the class code rate, then applying the company's experience modification factor (EMR) to the result.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div class="card">
         <h2 style="font-size:1.3rem;">Do Florida Tree Service Companies Have to Carry Workers' Comp?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>Tree pruning and removal (class 0106) is not on Florida's list of construction classifications, so a tree-only company is treated as non-construction (Florida Administrative Code Rule 69L-6.021). Landscape gardening (class 0042) is on that list, so a company that also does landscaping work can be treated as a construction employer. That distinction matters because non-construction employers in Florida only need workers' compensation once they have four or more employees, full-time or part-time combined, rather than the one-employee threshold that applies to building trades. Work that's tied directly to a construction or land-development project can shift how it's classified, so it's worth confirming with an insurance advisor if your crew regularly works construction sites. Florida doesn't require a specific statewide contractor license for tree trimming or removal the way it does for trades like roofing or electrical, but many counties and cities require a local tree-removal permit, and proof of workers' comp is often part of that process. Tree service companies that bring in subcontractors, especially extra storm-response crews during hurricane season, are also responsible for confirming those subs carry their own coverage.</p>
       </div>
+      </div>
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
-        <h2 style="font-size:1.3rem;">What Are the Most Common Workers' Comp Mistakes Tree Service Companies Make?</h2>
+        <h2 style="font-size:1.3rem;">Which NCCI Class Code and Rate Applies to Florida Tree Service Companies?</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>The mistake that shows up most often is misclassifying climbers and aerial crews under the lower-rated Code 0042 instead of Code 0106 to shave down premium, which is one of the fastest ways to trigger a painful audit bill once a carrier reviews the actual work being performed. Under-reporting payroll during storm season is another common gap, since hurricane cleanup work often means overtime, temporary labor, and subcontracted crews that need to be reported as they happen rather than caught at year-end audit. Owner exclusions cause trouble too, particularly when an officer files an exemption without understanding that it only covers them personally. Skipping certificate-of-insurance checks on subcontracted storm crews is a significant risk, since an uninsured sub's injury becomes the primary company's liability. And some tree service owners don't realize where workers' comp stops and general liability starts, workers' comp covers their own injured crew, not damage to a customer's roof or fence from a falling limb.</p>
+        <p>Tree service crews in Florida are rated under NCCI Class Code 0106, &ldquo;Tree Pruning, Spraying, Repairing &mdash; All Operations &amp; Drivers.&rdquo; It covers climbing, cutting, pruning, spraying, and removal work performed with hand tools, chainsaws, or mechanical equipment, whether crews are working from the ground, a ladder, or an aerial bucket, and it extends to the drivers who support that work. The Florida advisory rate for Code 0106 is $6.089 per $100 of payroll, effective January 1, 2026, with a minimum premium of $769. That's meaningfully higher than Code 0042, &ldquo;Landscape Gardening &amp; Drivers,&rdquo; which covers ground-level lawn and garden work at a Florida advisory rate of $4.144 per $100 of payroll, because climbing and aerial work carry more injury risk than mowing and planting. Premium is calculated by dividing payroll by 100, multiplying by the class code rate, then applying the company's experience modification factor (EMR) to the result.</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.3rem;">What Determines Workers' Comp Costs for Florida Tree Service Companies?</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Payroll size is the biggest driver of premium, since more crew on the books means more exposure to rate against. Getting the class code right matters just as much, since climbing and aerial work under Code 0106 costs noticeably more to insure than ground-level work under Code 0042. Claims history feeds directly into the EMR, so a track record of falls, chainsaw injuries, or chipper accidents pushes costs up for years afterward. The amount of aerial and elevated work a company takes on is its own risk factor, since crews spending more time in the canopy carry more exposure than those doing mostly ground-based pruning. Florida's hurricane season adds its own pressure too, since storm-response work means more overtime, more temporary labor, and historically more claims industry-wide. And bringing on uninsured subcontractors for overflow storm work adds exposure that can end up imputed back to the primary company.</p>
+      </div>
       </div>
     </div>
   </div>
@@ -132,7 +160,20 @@
 
 <section>
   <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
+    <div class="grid grid-2 reveal-stagger" style="align-items:stretch;">
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
+      <div class="card">
+        <h2 style="font-size:1.3rem;">What Are the Most Common Workers' Comp Mistakes Tree Service Companies Make?</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>The mistake that shows up most often is misclassifying climbers and aerial crews under the lower-rated Code 0042 instead of Code 0106 to shave down premium, which is one of the fastest ways to trigger a painful audit bill once a carrier reviews the actual work being performed. Under-reporting payroll during storm season is another common gap, since hurricane cleanup work often means overtime, temporary labor, and subcontracted crews that need to be reported as they happen rather than caught at year-end audit. Owner exclusions cause trouble too, particularly when an officer files an exemption without understanding that it only covers them personally. Skipping certificate-of-insurance checks on subcontracted storm crews is a significant risk, since an uninsured sub's injury becomes the primary company's liability. And some tree service owners don't realize where workers' comp stops and general liability starts, workers' comp covers their own injured crew, not damage to a customer's roof or fence from a falling limb.</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.3rem;">Why Work With GL Insurance Brokers?</h2>
+        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
+        <p>Storm cleanup calls can turn a routine tree job into a high-stakes one overnight, and that's exactly the kind of risk GL Insurance Brokers builds coverage around for Florida arborists and tree service companies. We shop your policy across a wide carrier network to find pricing that reflects the realities of climbing, chainsaw work, and chipper operation, keep certificates moving fast so a crew is never sidelined by paperwork, and stay involved through your audit to catch discrepancies early.</p>
+      </div>
+      </div>
+      <div class="gc-col" style="display:flex;flex-direction:column;gap:26px;">
       <div class="card">
         <h2 style="font-size:1.3rem;">The Most Common On-the-Job Risks for Florida Tree Service Companies</h2>
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
@@ -143,22 +184,6 @@
         <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
         <p>For an injured crew member, workers' comp covers medical treatment, rehabilitation, and a portion of lost wages while they recover. If a workplace fatality occurs, which is a real risk given the height and equipment involved in this trade, it extends death benefits to dependents. Most policies also bundle in employer's liability coverage, which helps cover legal defense costs if an injured worker pursues a claim against the employer directly.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="grid grid-2 reveal-stagger" style="align-items:start;">
-      <div class="card">
-        <h2 style="font-size:1.3rem;">What Determines Workers' Comp Costs for Florida Tree Service Companies?</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Payroll size is the biggest driver of premium, since more crew on the books means more exposure to rate against. Getting the class code right matters just as much, since climbing and aerial work under Code 0106 costs noticeably more to insure than ground-level work under Code 0042. Claims history feeds directly into the EMR, so a track record of falls, chainsaw injuries, or chipper accidents pushes costs up for years afterward. The amount of aerial and elevated work a company takes on is its own risk factor, since crews spending more time in the canopy carry more exposure than those doing mostly ground-based pruning. Florida's hurricane season adds its own pressure too, since storm-response work means more overtime, more temporary labor, and historically more claims industry-wide. And bringing on uninsured subcontractors for overflow storm work adds exposure that can end up imputed back to the primary company.</p>
-      </div>
-      <div class="card">
-        <h2 style="font-size:1.3rem;">Why Work With GL Insurance Brokers?</h2>
-        <div class="divider-star" style="margin:10px 0 16px;"><span class="star"></span></div>
-        <p>Storm cleanup calls can turn a routine tree job into a high-stakes one overnight, and that's exactly the kind of risk GL Insurance Brokers builds coverage around for Florida arborists and tree service companies. We shop your policy across a wide carrier network to find pricing that reflects the realities of climbing, chainsaw work, and chipper operation, keep certificates moving fast so a crew is never sidelined by paperwork, and stay involved through your audit to catch discrepancies early.</p>
       </div>
     </div>
   </div>
