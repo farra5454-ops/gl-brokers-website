@@ -1615,3 +1615,9 @@ section.navy.about-why{ background:radial-gradient(120% 160% at 15% 0%, #123262 
   table.data-table:not(:has(th:nth-child(3))) { min-width: 0; }
   table.data-table:not(:has(th:nth-child(3))) th, table.data-table:not(:has(th:nth-child(3))) td { padding: 12px; }
 }
+
+/* FAQ: two columns of questions on computers, one on phones (2026-12-19) */
+.ca-faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}.ca-faq-cols .faq-list{max-width:none;margin:0}@media (max-width:760px){.ca-faq-cols{grid-template-columns:1fr}}
+
+/* Footer: phones put "Southwest Florida" on its own line (2026-12-19) */
+@media (max-width:760px){.foot-sw{display:block}}

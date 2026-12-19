@@ -63,3 +63,9 @@
 @media (max-width:760px){.page-hero{padding-top:calc(var(--hdr) + 24px);padding-bottom:24px;}.page-hero h1{margin-bottom:16px;}.page-hero .lede{margin-bottom:24px;font-size:1rem;}.breadcrumbs{margin-bottom:12px;}.breadcrumbs a,.footer-bottom a{display:inline-block;padding:12px 0;margin:-12px 0;}.footer-links{gap:0;}.footer-links a{display:block;padding:11px 0;}.cities-block .city-pill{padding:12px 0;}.cta-band .cta-phone,.talk-phone{min-height:44px;}td>a{display:inline-block;padding:11px 0;margin:-11px 0;}table.data-table:not(:has(th:nth-child(3))){min-width:0;}table.data-table:not(:has(th:nth-child(3))) th,table.data-table:not(:has(th:nth-child(3))) td{padding:12px;}}
 
 @media (max-width:760px){.site-header.is-solid{-webkit-backdrop-filter:none;backdrop-filter:none;}}
+
+/* FAQ: two columns of questions on computers, one on phones (2026-12-19) */
+.ca-faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}.ca-faq-cols .faq-list{max-width:none;margin:0}@media (max-width:760px){.ca-faq-cols{grid-template-columns:1fr}}
+
+/* Footer: phones put "Southwest Florida" on its own line (2026-12-19) */
+@media (max-width:760px){.foot-sw{display:block}}
