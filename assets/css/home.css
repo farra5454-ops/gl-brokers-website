@@ -738,7 +738,7 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 #free-quote .contact-info-card.card-light h2 {color:var(--navy-900)}
 #free-quote .contact-info-card.card-light .next-steps li {color:var(--navy-800);border-top-color:var(--line)}
 #free-quote .form-banner {background:radial-gradient(120% 160% at 20% 0,var(--navy-700),var(--navy-950) 65%);margin:-38px -38px 30px;padding:22px 24px;border-radius:var(--radius-lg) var(--radius-lg) 0 0;text-align:center}
-#free-quote .form-banner h1, #free-quote .form-banner h2 {color:#fff;margin:0;font-weight:500;letter-spacing:-.015em;white-space:nowrap;font-size:clamp(.92rem, 2.6vw, 1.45rem)}
+#free-quote .form-banner h1, #free-quote .form-banner h2 {color:#fff;margin:0;font-weight:500;letter-spacing:-.015em;white-space:nowrap;font-size:clamp(1rem, 2.6vw, 1.45rem)}
 #free-quote .contact-info-card .divider-star {margin:10px 0 16px}
 #free-quote .contact-details {list-style:none;margin:0;padding:0}
 #free-quote .contact-details li {padding:14px 0;border-top:1px solid var(--line);color:var(--navy-800);font-size:.95rem;line-height:1.55}
