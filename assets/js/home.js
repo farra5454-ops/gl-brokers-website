@@ -20,6 +20,12 @@
     tryPlay();
     // Some phones block autoplay until the first touch; start it then
     document.addEventListener("touchstart", tryPlay, { once: true, passive: true });
+    // Loading fix (2026-12-19): stop decoding the video while it is scrolled out of view
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) tryPlay(); else heroVideo.pause();
+      }).observe(heroVideo);
+    }
   }
   /* Mobile menu */
   var toggle = document.querySelector(".nav-toggle");

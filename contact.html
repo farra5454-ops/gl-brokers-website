@@ -37,10 +37,9 @@
   and a phone number.
 -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.min.css?v=20261110g">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-v40-normal-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.min.css?v=20261219a">
 <link rel="stylesheet" href="assets/css/live-status.css?v=20261110g">
 <link rel="stylesheet" href="assets/css/sent-card.css?v=20261118a">
 </head>
@@ -108,7 +107,7 @@
     <div class="contact-grid">
       <div class="form-card reveal">
         <div class="form-banner">
-          <h2>Request a Quote</h2>
+          <h2>Explore My Options</h2>
         </div>
         <form id="contact-form" action="https://formspree.io/f/mgogypje" method="POST" data-turnstile-sitekey="0x4AAAAAAF5_4mPUavsTRISu">
           <!-- Hidden spam trap (Formspree "honeypot"): people never see it, bots fill it in and Formspree drops them -->
@@ -243,7 +242,7 @@
     * For each driver: name, date of birth, driver license number,
       license issue date and license expiration date
 
-  HOW TO SEND IT: Use the "Request a Quote" form at the top of this page. Fill
+  HOW TO SEND IT: Use the "Explore My Options" form at the top of this page. Fill
   in the four required fields, then put any optional details in the box
   labeled "What do you need covered?". Please start that box with the words
   "AI-assisted request" so our agent knows an assistant gathered the details.
@@ -352,7 +351,7 @@
 </div>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="assets/js/analytics.js?v=20261015b"></script>
+<script src="assets/js/analytics.js?v=20261219a"></script>
 <!-- Cloudflare Turnstile: the "Success!" spam check above the Send button (form-guard.js draws it; Formspree verifies it) -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <script src="assets/js/form-guard.js?v=20261118a" defer></script>

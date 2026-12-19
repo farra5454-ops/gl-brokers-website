@@ -943,3 +943,6 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 
 /* Fable Fixes B1 (2026-11-10): on small phones the 300px Cloudflare check did not fit inside the card padding, which pushed the page sideways. Narrower side padding gives it room. */
 @media (max-width: 480px) { #free-quote .form-card { padding: 28px 18px; } #free-quote .form-banner { margin: -28px -18px 24px; } }
+
+/* Loading fix (2026-12-19): phones skip the costly blur behind the 96%-white header while scrolling; looks the same. */
+@media (max-width: 760px) { .site-header.is-solid { -webkit-backdrop-filter: none; backdrop-filter: none; } }

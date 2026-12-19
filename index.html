@@ -490,7 +490,7 @@ html[data-office="closed"] .ls-block .live-status .ls-clock { flex: 1; justify-c
   .ls-block .ekg-head { animation: ekgHead 3.2s linear infinite !important; }
 }
 </style>
-<link rel="stylesheet" href="assets/css/home.css?v=20261110g">
+<link rel="stylesheet" href="assets/css/home.css?v=20261219a">
 <!-- Turnstile spam-check box rules from sent-card.css, kept here so the box has its space from the first moment. -->
 <style>.cf-check{min-height:65px;margin:6px 0 16px}.cf-note{margin:10px 0 0;text-align:center;font-size:14px;color:#b42318}.cf-note:empty{display:none}</style>
 <!-- sent-card.css is only used after the quote form sends, so it loads without holding up the first screen. -->
@@ -806,7 +806,7 @@ html[data-office="closed"] .ls-block .live-status .ls-clock { flex: 1; justify-c
     <div class="contact-grid">
       <div class="form-card reveal">
         <div class="form-banner">
-          <h2 id="quote-title">Request a Quote</h2>
+          <h2 id="quote-title">Explore My Options</h2>
         </div>
         <form id="contact-form" action="https://formspree.io/f/mgogypje" method="POST" data-turnstile-sitekey="0x4AAAAAAF5_4mPUavsTRISu" data-turnstile-lazy>
           <!-- Hidden spam trap (Formspree "honeypot"): people never see it, bots fill it in and Formspree drops them -->
@@ -986,11 +986,11 @@ html[data-office="closed"] .ls-block .live-status .ls-clock { flex: 1; justify-c
      On phones the script waits until the quote form is near the screen or touched (data-turnstile-lazy on the form). -->
 <script src="assets/js/form-guard.js?v=20261118a" defer></script>
 <script src="assets/js/sent-card.js?v=20261109" defer></script>
-<script src="assets/js/home.js?v=20261118a" defer></script>
+<script src="assets/js/home.js?v=20261219a" defer></script>
 <script>
   /* Analytics (GA4 + call/lead tracking) only on the live site, so local previews don't count as visits. */
   if (location.protocol === "https:") {
-    var a = document.createElement("script"); a.src = "assets/js/analytics.js"; document.body.appendChild(a);
+    var a = document.createElement("script"); a.src = "assets/js/analytics.js?v=20261219a"; document.body.appendChild(a);
   }
 </script>
 <script src="assets/js/live-status.js?v=20261016x" defer></script>
