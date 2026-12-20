@@ -1629,5 +1629,8 @@ section.navy.about-why{ background:radial-gradient(120% 160% at 15% 0%, #123262 
   .site-footer .footer-grid.no-brand .footer-links li{ font-size:15px; line-height:24.75px; margin:0 0 6px; }
   .site-footer .footer-grid.no-brand .footer-links a{ display:block; font-size:14px; line-height:23.1px; padding:6px 0; }
   .site-footer .footer-grid.no-brand .footer-links.footer-links-split{ row-gap:normal; column-gap:20px; }
-  .site-footer .footer-bottom{ font-size:13.5px; padding-top:24px; padding-bottom:30px; }
+  .site-footer .footer-bottom{ font-size:13.5px; padding-top:24px; padding-bottom:30px; align-items:normal; gap:20px; }
+  .site-footer .footer-grid.no-brand{ align-items:stretch; }
+  .site-footer .footer-bottom-links{ display:contents; }
+  .site-footer .footer-bottom a{ display:inline-block; padding:12px 0; margin:-12px 0; }
 }
