@@ -1622,7 +1622,12 @@ section.navy.about-why{ background:radial-gradient(120% 160% at 15% 0%, #123262 
 /* Footer: phones put "Southwest Florida" on its own line (2026-12-19) */
 @media (max-width:760px){.foot-sw{display:block}}
 
-/* Footer on phones: Get In Touch lines up with the Workers' Comp by Trade column (2026-12-20) */
+/* Footer on phones: every page uses the home page's mobile footer style (2026-12-20) */
 @media (max-width: 760px){
-  .site-footer .footer-grid.no-brand{ grid-template-columns:1fr 1fr; column-gap:16px; }
+  .site-footer .footer-grid.no-brand{ grid-template-columns:1fr 1fr; gap:32px 20px; padding-top:36px; padding-bottom:36px; }
+  .site-footer .footer-grid.no-brand h3{ margin-bottom:22px; line-height:12px; }
+  .site-footer .footer-grid.no-brand .footer-links li{ font-size:15px; line-height:24.75px; margin:0 0 6px; }
+  .site-footer .footer-grid.no-brand .footer-links a{ display:block; font-size:14px; line-height:23.1px; padding:6px 0; }
+  .site-footer .footer-grid.no-brand .footer-links.footer-links-split{ row-gap:normal; column-gap:20px; }
+  .site-footer .footer-bottom{ font-size:13.5px; padding-top:24px; padding-bottom:30px; }
 }
