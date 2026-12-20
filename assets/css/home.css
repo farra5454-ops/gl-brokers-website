@@ -1022,3 +1022,6 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
   .cov-slice img, .cov-more svg { transition: none; }
   .coverage .cov-slice img { transform: none !important; }
 }
+
+/* Footer on phones: Get In Touch lines up with the Insurance column on the right (2026-12-20) */
+@media (max-width:760px){.site-footer .footer-grid{grid-template-columns:1fr 1fr;column-gap:20px}.site-footer .footer-grid>div:nth-child(2){grid-column:1 / -1}}

@@ -1621,3 +1621,8 @@ section.navy.about-why{ background:radial-gradient(120% 160% at 15% 0%, #123262 
 
 /* Footer: phones put "Southwest Florida" on its own line (2026-12-19) */
 @media (max-width:760px){.foot-sw{display:block}}
+
+/* Footer on phones: Get In Touch lines up with the Workers' Comp by Trade column (2026-12-20) */
+@media (max-width: 760px){
+  .site-footer .footer-grid.no-brand{ grid-template-columns:1fr 1fr; column-gap:16px; }
+}
