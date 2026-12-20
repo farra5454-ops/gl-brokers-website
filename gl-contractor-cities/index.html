@@ -30,8 +30,20 @@
 
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/manrope-normal-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/fraunces-v40-normal-latin.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.min.css?v=20261219d">
+<link rel="stylesheet" href="../assets/css/style.min.css?v=20261220a">
 <link rel="stylesheet" href="../assets/css/live-status.css?v=20261110g">
+<style>
+/* Phone view for the city table: each city becomes a stacked card, no sideways scrolling */
+@media (max-width: 760px){
+  .table-wrap:has(.gl-ct-table){overflow:visible;border:0;border-radius:0;background:transparent;}
+  .gl-ct-table, .gl-ct-table tbody{display:block;min-width:0 !important;width:100%;background:transparent;}
+  .gl-ct-table tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+  .gl-ct-table tr{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:14px 16px;margin:0 0 14px;}
+  .gl-ct-table td{display:block;border:0;padding:4px 0;font-size:.97rem;line-height:1.5;}
+  .gl-ct-table td.gl-ct-city{font-size:1.12rem;padding:0 0 8px;border-bottom:1px solid var(--line-soft);margin-bottom:8px;}
+  .gl-ct-table td[data-label]::before{content:attr(data-label);display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);font-weight:600;margin-bottom:2px;}
+}
+</style>
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="gl-mark" viewBox="0 0 64 64"><path d="M6 41c3.5 9.5 12.5 16.5 24 17 9 .4 17-3.6 22-10.5-5.5 5-13 7.6-21 7C20 53.8 11 48.5 6 41Z" fill="#D9A835"/><circle cx="33" cy="30" r="24" fill="#0B2145" stroke="#D9A835" stroke-width="2.4"/><circle cx="33" cy="30" r="20" fill="none" stroke="#F0D38F" stroke-width=".8" opacity=".6"/><text x="33" y="37.5" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="20" fill="#FFFDFA">GL</text></symbol><symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol></svg>
@@ -99,17 +111,17 @@
     </div>
     <div style="max-width:70ch;margin:0 auto 34px;"><p>Every contractor in Southwest Florida eventually hits the same wall: the general contractor, the property manager, or the municipality will not let a crew on site without a certificate of insurance, and often not without being named as an additional insured on the policy. Florida's Construction Industry Licensing Board sets the floor, but the real-world standard on commercial jobs across Lee, Collier and Charlotte counties runs to $1,000,000 per occurrence and $2,000,000 aggregate.</p><p>What changes from city to city is the exposure underneath that certificate. A seawall crew working over a Cape Coral canal, a roofer on a Sanibel elevated build, and a retail build-out contractor in Estero are all buying &ldquo;general liability,&rdquo; but they are not carrying the same risk, and they should not be paying the same rate. Local permitting, flood zone, wind exposure and the mix of residential versus commercial work all move the number.</p><p>Compare the eight markets below, then pick your city for the local requirements, a realistic cost range, and the coverage gaps that catch contractors out in that specific market.</p></div>
     <div class="table-wrap">
-      <table class="data-table">
+      <table class="data-table gl-ct-table">
         <caption class="sr-only">Southwest Florida cities compared for contractor general liability</caption>
         <tr><th scope="col">City</th><th scope="col">County</th><th scope="col">Who Issues Permits</th><th scope="col">Main Contractor Exposure</th></tr>
-        <tr><td><a href="/gl-contractor-cities/fort-myers" style="font-weight:700;">Fort Myers</a></td><td>Lee</td><td>City of Fort Myers inside city limits; Lee County outside them</td><td>The largest employer base in the region and the deepest subcontractor chains</td></tr>
-        <tr><td><a href="/gl-contractor-cities/cape-coral" style="font-weight:700;">Cape Coral</a></td><td>Lee</td><td>The city's own building division</td><td>Over-water work on 400+ miles of canals: seawalls, docks, lifts and pools</td></tr>
-        <tr><td><a href="/gl-contractor-cities/naples" style="font-weight:700;">Naples</a></td><td>Collier</td><td>City of Naples inside city limits; Collier County for unincorporated areas like North Naples and Golden Gate</td><td>High-value coastal property where a small mistake becomes a large claim</td></tr>
-        <tr><td><a href="/gl-contractor-cities/bonita-springs" style="font-weight:700;">Bonita Springs</a></td><td>Lee</td><td>City of Bonita Springs inside city limits</td><td>Imperial River flood-zone work and heavy seasonal staffing swings</td></tr>
-        <tr><td><a href="/gl-contractor-cities/estero" style="font-weight:700;">Estero</a></td><td>Lee</td><td>Village of Estero inside village limits</td><td>Retail and restaurant build-outs around Coconut Point and Miromar</td></tr>
-        <tr><td><a href="/gl-contractor-cities/punta-gorda" style="font-weight:700;">Punta Gorda</a></td><td>Charlotte</td><td>City of Punta Gorda or Charlotte County, depending on the job location</td><td>Historic-district renovation and marine crews</td></tr>
-        <tr><td><a href="/gl-contractor-cities/lehigh-acres" style="font-weight:700;">Lehigh Acres</a></td><td>Lee</td><td>Lee County (no city government)</td><td>High-volume tract-home subcontracting</td></tr>
-        <tr><td><a href="/gl-contractor-cities/sanibel" style="font-weight:700;">Sanibel</a></td><td>Lee</td><td>City of Sanibel, with island rules that differ from mainland Lee County</td><td>Strict island building rules, causeway logistics and elevated coastal work</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/fort-myers" style="font-weight:700;">Fort Myers</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Fort Myers inside city limits; Lee County outside them</td><td data-label="Main contractor exposure">The largest employer base in the region and the deepest subcontractor chains</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/cape-coral" style="font-weight:700;">Cape Coral</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">The city's own building division</td><td data-label="Main contractor exposure">Over-water work on 400+ miles of canals: seawalls, docks, lifts and pools</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/naples" style="font-weight:700;">Naples</a></td><td data-label="County">Collier</td><td data-label="Who issues permits">City of Naples inside city limits; Collier County for unincorporated areas like North Naples and Golden Gate</td><td data-label="Main contractor exposure">High-value coastal property where a small mistake becomes a large claim</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/bonita-springs" style="font-weight:700;">Bonita Springs</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Bonita Springs inside city limits</td><td data-label="Main contractor exposure">Imperial River flood-zone work and heavy seasonal staffing swings</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/estero" style="font-weight:700;">Estero</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">Village of Estero inside village limits</td><td data-label="Main contractor exposure">Retail and restaurant build-outs around Coconut Point and Miromar</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/punta-gorda" style="font-weight:700;">Punta Gorda</a></td><td data-label="County">Charlotte</td><td data-label="Who issues permits">City of Punta Gorda or Charlotte County, depending on the job location</td><td data-label="Main contractor exposure">Historic-district renovation and marine crews</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/lehigh-acres" style="font-weight:700;">Lehigh Acres</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">Lee County (no city government)</td><td data-label="Main contractor exposure">High-volume tract-home subcontracting</td></tr>
+        <tr><td class="gl-ct-city"><a href="/gl-contractor-cities/sanibel" style="font-weight:700;">Sanibel</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Sanibel, with island rules that differ from mainland Lee County</td><td data-label="Main contractor exposure">Strict island building rules, causeway logistics and elevated coastal work</td></tr>
       </table>
     </div>
     <p style="max-width:70ch;margin:18px auto 0;font-size:.95rem;color:var(--ink-faint);">Across all eight cities, certificate and additional insured requirements come from your contracts, not the city. $1M per occurrence / $2M aggregate is the common commercial standard.</p>
