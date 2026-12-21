@@ -112,7 +112,7 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 .nav-toggle[aria-expanded="true"] span:last-child { top: 21px; transform: rotate(-45deg); }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; isolation: isolate; min-height: max(640px, 82svh); color: var(--white); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+.hero { position: relative; isolation: isolate; min-height: max(640px, 100svh); color: var(--white); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 .hero-still, .hero-still img, .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-still { z-index: -3; }
 .hero-video { z-index: -2; transform: scale(1.04); opacity: 0; transition: opacity 1.2s ease; }
@@ -169,7 +169,8 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 .split-head--dark > p { color: rgba(255, 255, 255, .7); }
 
 /* ---------- Industries ---------- */
-.industries { background: var(--sand); padding: clamp(96px, 11vw, 150px) 0; }
+.industries { background: var(--sand); padding: 56px 0; }
+.industries .split-head { margin-bottom: clamp(28px, 3vw, 42px); }
 .trade-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .trade { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--navy); isolation: isolate; }
 .trade img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1.2s var(--ease), filter .6s; filter: saturate(.9); }
@@ -583,11 +584,6 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
   }
 }
 
-/* Phones: half the white space under the Commercial Property photo, and 25% less above Industries */
-@media (max-width: 760px) {
-  .industries { padding-top: 72px; }
-}
-
 /* Desktop footer: the "B" in Brokers sits centered over the "C" in COMPANY (the logo hangs left
    into the margin; on narrower screens it stops short of the window edge). The gold line starts
    just after the wordmark; the star stays at the page center. */
@@ -615,7 +611,7 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 /* Desktop: 25% less space between homepage sections */
 @media (min-width: 761px) {
   .carriers-inner { padding-top: 25.5px; padding-bottom: 25.5px; }
-  .industries { padding: clamp(72px, 8.25vw, 112.5px) 0; }
+  .industries { padding: clamp(48px, 5.25vw, 72px) 0; }
   .auto { padding: clamp(48px, 5.25vw, 72px) 0; }
   .quote { padding: clamp(72px, 8.25vw, 112.5px) 0; }
   .cities { padding: clamp(42px, 4.5vw, 63px) 0; }
@@ -650,6 +646,13 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 /* Home page (approved by Alex 2026-11-09): a quarter inch (24px on screen) more space between "Licensed agents answering..." and the coverage row
    (General Liability, Workers' Comp...). The row is drawn at 95%, so 24 / .95 gives 24px on screen. */
 @media (min-width: 981px) { .hero .hero-rail { margin-top: calc(24px / .95); } }
+/* Short laptop windows: tighter gaps so the coverage links still fit on the first screen */
+@media (min-width: 981px) and (max-height: 670px) {
+  .hero { min-height: 100svh; }
+  .hero .hero-inner { padding-top: 102px; }
+  .hero .hero-status-desk { margin-top: 20px; }
+  .hero .hero-rail { margin-top: 10px; }
+}
 /* Home page (approved by Alex 2026-11-09): GL Brokers logo and name in the left corner, mirroring Get a Quote on the right:
    the same 21px from the left edge as from the top. */
 @media (min-width: 981px) {
