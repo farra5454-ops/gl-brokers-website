@@ -1025,3 +1025,19 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 
 /* Footer on phones: Get In Touch lines up with the Insurance column on the right (2026-12-20) */
 @media (max-width:760px){.site-footer .footer-grid{grid-template-columns:1fr 1fr;column-gap:20px}.site-footer .footer-grid>div:nth-child(2){grid-column:1 / -1}}
+
+/* Business Auto (2026-12-21): dark navy band with blueprint frame, white text */
+.ax{position:relative;background-color:#07152c;background-image:linear-gradient(rgba(240,211,143,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(240,211,143,.045) 1px,transparent 1px);background-size:48px 48px;background-position:center top;color:#fff;--ax-frame:rgba(240,211,143,.2);--ax-inset:28px;--ax-tick:24px;}
+.ax::before{content:"";position:absolute;inset:var(--ax-inset);pointer-events:none;border:1px solid var(--ax-frame);outline:1px solid rgba(240,211,143,.12);outline-offset:4px;background:repeating-linear-gradient(90deg,var(--ax-frame) 0 1px,transparent 1px calc(var(--ax-tick) * 5)) top / 100% 11px no-repeat,repeating-linear-gradient(90deg,var(--ax-frame) 0 1px,transparent 1px calc(var(--ax-tick) * 5)) bottom / 100% 11px no-repeat,repeating-linear-gradient(90deg,rgba(240,211,143,.14) 0 1px,transparent 1px var(--ax-tick)) top / 100% 6px no-repeat,repeating-linear-gradient(90deg,rgba(240,211,143,.14) 0 1px,transparent 1px var(--ax-tick)) bottom / 100% 6px no-repeat;}
+.ax > .shell{position:relative;z-index:1;}
+.ax .eyebrow{color:#d9a835;}
+.ax .auto-copy h2,.ax .auto-copy h2 em{color:#fff;}
+.ax .auto-lede{color:rgba(255,255,255,.85);}
+.ax-list{list-style:none;margin:22px 0 28px;padding:0;border-top:1px solid rgba(217,168,53,.4);max-width:470px;}
+.ax-list li{display:flex;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(217,168,53,.22);font-weight:600;font-size:15.5px;color:#fff;}
+.ax-list li::before{content:"";flex:0 0 14px;height:2px;background:#d9a835;}
+.ax-fig{margin:0;}
+.ax-fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:58% 72%;outline:1px solid rgba(240,211,143,.5);outline-offset:8px;}
+.ax-fig figcaption{margin-top:22px;display:flex;align-items:center;gap:10px;font:500 11px/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#f0d38f;}
+.ax-fig figcaption::before{content:"";width:24px;height:1px;background:#d9a835;}
+@media (max-width:760px){.ax::before{--ax-inset:8px;--ax-tick:16px;}.ax::before{outline-offset:3px;}}
