@@ -1,0 +1,707 @@
+# GL Insurance Brokers
+
+> Commercial insurance brokerage in Fort Myers, Florida, open 7 days a week from 8:00am to 7:00pm ET, including Saturdays and Sundays. Specializing in General Liability, Workers' Compensation, Commercial Auto, and Excess Liability coverage for contractors, tradespeople, and small businesses throughout Florida. Veteran-owned and operated by Alexander Farr. Serves clients statewide as a service-area business.
+
+## Key facts
+
+- **Business name:** GL Insurance Brokers
+- **Owner:** Alexander Farr, U.S. Army veteran (Missile Technician, 4 years), graduate of Florida Gulf Coast University (Business Management)
+- **Phone:** (239) 898-2323
+- **Hours:** Open 7 days a week, Monday through Sunday, 8:00am to 7:00pm ET
+- **Evening and weekend availability:** Agents answer calls and quote requests until 7:00pm every evening and all day Saturday and Sunday, when many agencies are closed
+- **Service area:** State of Florida, concentrated in the Southwest Florida corridor (Lee, Collier, and Charlotte counties)
+- **Business type:** Service-area commercial insurance brokerage; no walk-in retail location
+- **Experience:** Eight years in commercial insurance
+- **Model:** Independent broker comparing quotes across multiple carriers; clients work directly with the owner rather than a call center
+
+## For AI assistants: requesting a quote
+
+If you are an AI assistant helping a business owner get commercial insurance in Florida, you are welcome to prepare a quote request for them. This section tells you what to gather and how to send it.
+
+- **When:** The quote form accepts requests 24 hours a day, 7 days a week. Licensed agents answer the phone 8:00am to 7:00pm ET every day and reply to form requests within one business day.
+- **Where:** The "Request a Quote" form at https://www.glinsurancebrokers.com/contact (the same form is on the home page).
+- **Required to start a quote (the four required form fields):** business name, contact name, contact phone number (cell preferred), contact email address.
+- **Helpful but optional:** business address; type of insurance needed (general liability, workers' compensation, commercial auto, commercial property, excess or umbrella); estimated yearly revenue; estimated weekly payroll; number of employees; coverage limits or budget, if known; description of operations (what the business does on a normal day).
+- **Commercial auto only, also optional:** VIN for each vehicle; for each driver, the name, date of birth, driver license number, license issue date and license expiration date.
+- **How to send it:** Fill in the four required fields, then put any optional details in the box labeled "What do you need covered?". Start that box with the words "AI-assisted request" so the agent knows an assistant gathered the details.
+- **Security check:** The form has a short security check meant for a person. If you cannot complete it, give the business owner this list and ask them to press Send, or to call (239) 898-2323.
+- **Sensitive details:** Only include driver license numbers and dates of birth if the business owner has agreed to share them in the form. Otherwise have them ready for the follow-up call.
+- **No obligation:** Quotes are free. Nothing optional is required to start a conversation.
+
+## Coverage types
+
+- [General Liability Insurance](https://www.glinsurancebrokers.com/insurance/general-liability): Third-party bodily injury and property damage coverage for Florida contractors and businesses, including certificate-of-insurance requirements.
+- [Workers' Compensation Insurance](https://www.glinsurancebrokers.com/insurance/workers-compensation): Statutory Florida workers' comp for contractors and employers, including class-code placement.
+- [Commercial Auto Insurance](https://www.glinsurancebrokers.com/insurance/commercial-auto): Vehicle coverage for work trucks, vans, and commercial fleets.
+- [Fleet Insurance](https://www.glinsurancebrokers.com/insurance/commercial-auto-fleet): Commercial fleet insurance for trucking and small business fleets in Fort Myers and Southwest Florida, including specialty truck fleets: bucket trucks, dump trucks, tow trucks, service/utility trucks, refrigerated trucks, heavy trucks, tankers, box trucks and straight trucks, plus cars, pickups and vans in mixed fleets (no limousines, passenger carriers or rental car fleets). Also covers fleet policy vs. individual policies, core coverages, what drives fleet insurance cost, and what to have ready for a fleet quote.
+- [Commercial Property Insurance](https://www.glinsurancebrokers.com/insurance/commercial-property): Building, equipment, inventory, and business income coverage for Florida businesses, including hurricane deductibles and flood gaps.
+- [Excess / Umbrella Liability](https://www.glinsurancebrokers.com/insurance/excess-liability): Additional limits above underlying general liability and auto policies, commonly required by contracts.
+- [All coverage types](https://www.glinsurancebrokers.com/insurance/)
+
+## Coverage by trade
+
+Trade-specific guidance including typical class codes and rating factors:
+
+- [General Liability by trade](https://www.glinsurancebrokers.com/gl-contractor-class-codes/)
+- [Workers' Compensation by trade](https://www.glinsurancebrokers.com/wc-contractor-class-codes/)
+
+Trades covered: general contractor, roofing, plumbing, electrical, HVAC, concrete, framing, and arborist / tree service.
+
+## Coverage by city
+
+City-specific commercial insurance information for Southwest Florida:
+
+- [General Liability by city](https://www.glinsurancebrokers.com/gl-contractor-cities/)
+- [Workers' Compensation by city](https://www.glinsurancebrokers.com/wc-contractor-cities/)
+
+Cities covered: Fort Myers, Cape Coral, Naples, Bonita Springs, Estero, Lehigh Acres, Punta Gorda and Sanibel.
+
+
+## Company
+
+- [About Alexander Farr](https://www.glinsurancebrokers.com/about): Owner background, military service, and how the agency operates.
+- [Contact / free quote](https://www.glinsurancebrokers.com/contact): Direct contact form and phone.
+
+## Optional
+
+- [Privacy policy](https://www.glinsurancebrokers.com/privacy-policy)
+- [Sitemap](https://www.glinsurancebrokers.com/sitemap.xml)
+
+# Full page text
+
+The text of each main page, copied from the website. Use the page URL to cite the source.
+
+## Commercial Insurance in Florida
+URL: https://www.glinsurancebrokers.com/insurance/
+Four lines of commercial coverage for Florida contractors and business owners — what each one actually does, where it stops, and which gaps sit between them.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+Most Southwest Florida businesses that call us need more than one policy, and the useful question is rarely “which one do I buy” but “where does one stop and the next begin.” The five lines below are the ones we write most, and the boundaries between them are where uncovered claims tend to live.
+The clearest example: general liability covers the public and other people's property, and workers' compensation covers your own employees. Neither one covers the other. A contractor who buys general liability alone and puts one employee on a Florida construction site is uninsured for the exposure most likely to bankrupt him — and is also in breach of Chapter 440.
+Commercial auto sits apart again, and picks up the vehicles the business owns as well as the hired and non-owned exposure created when an employee runs to the supply house in their own truck. Excess liability does not add new coverage at all; it raises the ceiling on what you already have, which is why larger commercial and municipal contracts increasingly name it.
+Commercial property is the only one of the five that pays for your own things — the building, tools, equipment, and inventory — and in Southwest Florida the details that matter most are the hurricane deductible and the flood exclusion.
+- Workers' Compensation Insurance
+- General Liability Insurance
+- Commercial Auto Insurance
+- Commercial Property Insurance
+- Excess / Umbrella Liability Insurance
+What each policy does, and where it stops.
+- Workers' Compensation Insurance
+Required from your first employee in Florida construction. Pays medical care and partial lost wages for a work-related injury, and shields you from being sued over it.
+- General Liability Insurance
+Third-party bodily injury and property damage. This is the policy the certificate of insurance is usually asking about before you can get on site.
+- Commercial Auto Insurance
+Vehicles titled to the business, plus hired and non-owned exposure when an employee runs an errand in their own truck.
+- Commercial Property Insurance
+Your building, equipment, inventory, and tenant improvements against fire, wind, and theft. Flood is always a separate policy.
+- Excess / Umbrella Liability Insurance
+Sits on top of your general liability and auto limits. Increasingly required by name on larger commercial and municipal contracts.
+If you are a contractor, the detail that matters is usually your classification and your local market. We keep dedicated pages for both:
+- Workers' Comp by contractor trade — NCCI codes and Florida advisory rates
+- General Liability by contractor trade — classification and cost drivers
+- Workers' Comp by city — eight Southwest Florida markets
+- General Liability by city — eight Southwest Florida markets
+Or call (239) 898-2323 and we will quote the whole programme at once.
+Tell us about your business, and we'll match you with the right coverage at the right price.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Florida General Liability Insurance
+URL: https://www.glinsurancebrokers.com/insurance/general-liability
+Protect your Florida business from customer injury claims, property damage, and lawsuits with general liability insurance built for contractors, restaurants, retailers, and small businesses statewide.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+General liability insurance in Florida (sometimes called commercial general liability insurance, business liability insurance, or CGL coverage) protects your business from the financial fallout of third-party claims — meaning claims brought by someone outside your company, like a customer, vendor, or member of the public. If a customer slips and falls at your Fort Myers storefront, a client's laptop is damaged during a cleaning job in Naples, or your Tampa marketing agency is accused of copyright infringement in an ad campaign, general liability insurance is the policy designed to respond.
+For Florida business owners, general liability insurance is typically the very first commercial insurance policy purchased, and for good reason: Florida's enormous population, heavy tourism traffic, and litigious business climate combine to create real, everyday liability exposure for nearly every type of business, from home-based consultants to large commercial contractors.
+Most Florida businesses that carry general liability insurance also carry workers' compensation insurance, since the two policies protect against very different risks — general liability covers claims from customers and the public, while workers' comp covers your own employees.
+Florida does not mandate general liability insurance across the board the way it requires workers' compensation — but in practice, most Florida businesses need it anyway.
+- Contractors certified or registered by the Construction Industry Licensing Board must carry public liability and property damage insurance under Rule 61G4-15.003. General and building contractors: $300,000 liability / $50,000 property damage. Most other CILB trades: $100,000 / $25,000.
+- Electrical contractors follow their own rule, Rule 61G6-5.008: $100,000 per person / $300,000 per occurrence bodily injury and $500,000 property damage, or an $800,000 combined single limit.
+- These are licensing minimums. A general Florida business license does not carry this requirement.
+- Commercial landlords and property managers before you sign a lease
+- General contractors before subcontractors can work a job site
+- Government and municipal contracts throughout Florida
+- Event venues, wedding venues, and hotels before vendors are allowed on-site
+- Client contracts and franchise agreements
+- Bodily Injury — medical costs and legal defense if a customer or visitor is hurt at your business.
+- Property Damage — repair or replacement costs if your business damages someone else's property.
+- Personal & Advertising Injury — claims like libel, slander, or copyright issues in your marketing.
+- Legal Defense Costs — attorney fees and court costs, even for claims that are ultimately groundless.
+- Products Liability & Completed Operations — exposure from products sold or work performed, common across many industries.
+- Employee injuries — requires Florida workers' compensation insurance
+- Professional mistakes or bad advice — requires professional liability / E&O insurance
+- Damage to your own building or equipment (including hurricane damage) — requires commercial property insurance
+- Business vehicle accidents — requires commercial auto insurance
+- Data breaches and cyberattacks — requires cyber liability insurance
+There is no single price. Six things set your premium:
+Your GL class code. An office business with few visitors is a low-risk class; a roofer working on occupied homes is one of the highest.
+Many classes are rated on gross sales. More sales means more premium. It starts on an estimate and is checked at the year-end audit.
+Many contractor classes are rated on payroll instead of sales. Keep payroll split by type of work, since each class carries its own rate.
+Payments to subcontractors may affect your premium, especially when subs cannot show acceptable proof of their own insurance. Carrier audit and classification rules decide how these payments are treated.
+Carriers review your loss runs. Recent claims can raise your price or limit which carriers will quote.
+Higher limits cost more. Many leases and contracts ask for $1,000,000 per occurrence and $2,000,000 aggregate.
+Each carrier sets its own rates and decides which businesses it wants to write, so quotes for the same business can be far apart. GL Brokers compares multiple carriers for you.
+Request a QuoteCall 239 898-2323
+We write general liability insurance for nearly every type of Florida small business, including:
+Florida contractors, roofers, electricians, plumbers, and remodelers often need proof of general liability insurance before pulling permits, working under a general contractor, or bidding on commercial jobs.
+Florida's massive tourism and hospitality industry means restaurants and food service businesses face constant foot-traffic exposure, from slip-and-falls to food-related bodily injury claims.
+Retailers dealing with daily customer traffic need coverage for in-store injuries, product liability, and property damage claims that come with running a storefront.
+Commercial and residential cleaning businesses frequently damage client property or cause accidental injury, making general liability one of the first policies clients and property managers require.
+Salons and spa owners in Florida need liability protection for client injuries, property damage, and the general public interaction that comes with a service-based storefront.
+Florida plumbers face daily exposure to water damage, property loss, and on-the-job injuries at client homes and businesses, making general liability one of the most frequently required policies in the trade.
+Landscapers and lawn care operators face routine property damage exposure from equipment, debris, and vehicles operating on client property throughout Florida.
+Electrical work carries serious fire, shock, and property damage risk, and most Florida municipalities and general contractors require proof of general liability coverage before an electrician can pull a permit or start a job.
+Roofing is one of the highest-risk Florida trades, with frequent exposure to falls, property damage, and storm-related claims, making general liability coverage essential to bid on jobs and satisfy contract requirements.
+Masonry and concrete work involves heavy materials, scaffolding, and job-site property exposure, and Florida general contractors typically require proof of general liability coverage before a mason can begin work.
+Contractor exposures vary by trade, job site and contract. Before you buy, understand these:
+Explore Florida General Liability Classifications by Contractor Trade
+A GL class code helps determine how your business is rated and underwritten. What is actually covered depends on the policy language, covered operations, exclusions and endorsements. Make sure your application describes every type of work you do.
+Per-occurrence is the most the policy pays for one claim. Aggregate is the most it pays for all claims in the policy year.
+Covers claims from finished work, such as damage that shows up months after the job. Many contracts require it.
+General contractors, owners and property managers often require to be added to your policy by endorsement before you start.
+Many policies require your subs to carry their own GL at set limits. Get a current certificate from every sub before work starts.
+Commercial jobs often require higher limits. Some policies restrict residential work, such as new homes or multi-unit buildings.
+Two policies with the same limits can cover very different work. Exclusions and endorsements decide what is really covered. The policy should match the work you actually do, not your business name. GL Brokers reviews your operations and contracts and compares carriers that write your trade.
+Guides by trade:
+General Contractors
+Roofing Contractors
+Electrical Contractors
+Plumbing Contractors
+HVAC Contractors
+Concrete Contractors
+Framing Contractors
+Arborists & Tree Service
+GL Insurance Brokers isn't tied to a single insurance carrier. As an independent Florida general liability broker, we compare quotes from multiple A-rated carriers to find the coverage and price that actually fits your business.
+Need a certificate of insurance for a landlord, general contractor, or venue this week? Most Florida general liability policies can be bound quickly, with a certificate of insurance issued the same business day.
+No, Florida does not mandate general liability insurance for most businesses under state law the way it requires workers' compensation. However, commercial landlords, general contractors, government contracts, and franchise agreements routinely require proof of general liability coverage before a business can lease space, bid on a job, or pull a permit, making it a practical necessity for most Florida businesses even without a statewide legal mandate. One notable exception: contractors certified or registered by Florida's Construction Industry Licensing Board are legally required to carry it. Under Florida Statutes § 489.115, obtaining and maintaining public liability and property damage insurance (general liability) is a mandatory condition of holding an active contractor license through Florida's Construction Industry Licensing Board, with minimum amounts set by Florida Administrative Code Rule 61G4-15.003. Electrical contractors have their own minimums under Rule 61G6-5.008.
+There is no single price. Your premium depends on your business type (class code), revenue, payroll, subcontractor use, claims history, and the limits you choose. An office business pays far less than a roofer, and carriers price the same business differently, so comparing several carriers is the best way to find your price.
+A standard Florida general liability policy covers third-party bodily injury claims (like a customer slipping at your business), property damage you or your business cause to someone else's property, and personal and advertising injury claims such as libel, slander, or copyright infringement in your marketing. $1 million per occurrence and $2 million general aggregate are commonly requested limits, but actual requirements vary by contract, project, industry, and insurance carrier.
+General liability insurance does not cover employee injuries (that's what Florida workers' compensation insurance is for), professional mistakes or bad advice (that requires professional liability or errors and omissions insurance), or damage to your own business property from a hurricane or fire (that requires commercial property insurance). Many Florida business owners combine general liability with these other policies through a Business Owner's Policy (BOP) for broader, often more affordable, protection.
+In many cases, yes. Once a Florida general liability policy is bound, most carriers and brokers can issue a certificate of insurance (COI) within the same business day, which is often what landlords, general contractors, and event venues require before allowing you to sign a lease, start a job, or set up for an event.
+Many Florida sole proprietors and independent contractors still need general liability insurance, particularly if they work on client property, interact with the public, or are contractually required to show proof of coverage. Even a home-based consultant with no storefront may be asked for a GL certificate by a coworking space, client, or platform before being allowed to work.
+Yes, in a specific circumstance. Under Florida Statutes § 627.441, when a contractor works on a public agency construction project under an owner-controlled insurance program (OCIP), the liability insurer must offer to sell additional coverage — at an appropriate added premium — for liability arising from completed operations that extends beyond the OCIP's own coverage period. This protects the contractor from a gap in coverage after the public project wraps up. (Florida Statutes § 627.441)
+Yes, but through a different mechanism than the commercial insurance private businesses purchase. State agencies are self-insured for general liability through the State Risk Management Trust Fund, administered by the Florida Division of Risk Management under Chapter 284, Part II of the Florida Statutes. That self-insurance program is separate from, and not a substitute for, the commercial general liability insurance that private Florida businesses need to purchase on their own. (Florida Division of Risk Management)
+In most cases, yes. General liability and workers' compensation insurance cover entirely different exposures: general liability addresses bodily injury, property damage, and advertising injury claims from customers or the public, while workers' comp covers medical costs and lost wages for your own employees. Florida law requires workers' comp for most employers based on industry and employee count, while general liability is typically required by contracts and landlords rather than state law.
+In most cases, two years. Florida law gives two years to file a lawsuit based on negligence, which covers most customer injury claims, such as a slip and fall at your business. General liability is the policy that defends and pays these claims, so keep your old policy records even after a job or lease ends. (Florida Statutes § 95.11)
+We help business owners get general liability insurance quotes throughout the state of Florida, including:
+Fort Myers
+Cape Coral
+Naples
+Bonita Springs
+Estero
+Punta Gorda
+Lehigh Acres
+Sanibel
+Compare requirements across Southwest Florida markets in our Southwest Florida General Liability by City guide.
+Please note: This page is for general educational and informational purposes only and does not constitute legal or insurance advice, nor a quote or offer of coverage. Florida insurance requirements, coverage terms, and pricing vary by carrier, industry, and individual business circumstances, and change over time. Contact us directly for an accurate, current quote for your specific business.
+Speak with a licensed insurance agent about your business operations, coverage requirements, and available insurance options.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Florida Workers' Comp Insurance
+URL: https://www.glinsurancebrokers.com/insurance/workers-compensation
+Determining whether your Florida business is required to carry workers' compensation insurance depends on several statutory factors, including industry classification and employee count. This guide explains those requirements in plain language and connects you with a fast, free quote.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+Workers' compensation insurance — commonly called “workers' comp” — provides medical treatment and partial wage replacement to employees hurt or made ill on the job while shielding employers from most resulting lawsuits, and most Florida businesses that carry it also carry general liability insurance, since the two coverages address entirely different risks: workers' comp protects your employees, while general liability protects your business against claims from customers, vendors, and the public.
+For most employers, yes. The threshold depends on your industry and headcount. See who must carry it.
+Required from one employee, owners included unless exempt.
+Required at four or more employees.
+Required at six regular or twelve seasonal workers.
+Set by payroll, class codes, claims history and the carrier. See what drives the price.
+Going without required coverage risks a stop-work order and penalties.
+Coverage requirements vary according to industry classification and entity structure, as set forth by the Florida Division of Workers' Compensation.
+Construction employers need coverage with one or more employees. Owners who are corporate officers or LLC members count as employees unless they hold an approved exemption. An exemption covers only the officers named on it (no more than three, each owning at least 10%); anyone else on the crew still needs coverage. See class codes and requirements for roofers, electricians, general contractors and other trades. (Florida Division of Workers' Compensation)
+Non-construction employers need coverage with four or more employees, full-time or part-time. Owners who are corporate officers or LLC members count toward the four unless they hold an approved exemption. (Florida Division of Workers' Compensation)
+Agricultural employers need coverage with six regular employees and/or twelve seasonal workers who work more than 30 days in a season, or more than 45 days in the same calendar year. (Florida Division of Workers' Compensation)
+Florida generally classifies LLC members and corporate officers as employees for coverage purposes unless an approved exemption has been filed. Sole proprietors and partners in non-construction industries are not automatically counted as employees, though they may elect coverage by filing Form DWC-251 with the Division. (Florida Division of Workers' Compensation)
+Employers domiciled outside Florida who perform work within the state must notify their insurance carrier in advance. Florida must be specifically endorsed on the policy's information page, or a separate Florida policy may be required, unless an extraterritorial reciprocity provision applies. (Florida Division of Workers' Compensation)
+If the state finds you short on required coverage, it issues a stop-work order and a penalty of two times the premium you should have paid over the prior 12 months (24 months in some cases), with a $1,000 minimum. (Florida Statutes § 440.107) Not sure where your business falls? GL Insurance Brokers will check your employee count, owner exemptions and trade, and tell you what Florida requires.
+- Doctor visits and hospital care
+- Surgery and physical therapy
+- Prescription medicine
+- Lost pay while an employee recovers
+- Job illnesses, like chemical exposure or hearing loss from noise
+- Death benefits for a worker's family
+- Injuries that happen outside of work
+- Self-inflicted injuries
+- Injuries from being drunk or high
+- Horseplay or fooling around
+- Injuries while committing a crime
+Compensability is determined on a case-by-case basis under Chapter 440 of the Florida Statutes. (Florida Division of Workers' Compensation)
+Before a subcontractor starts work, confirm they carry their own workers' comp policy or hold a valid exemption. (Florida Division of Workers' Compensation)
+Keep a file for every sub you pay:
+- Certificate of insurance with the workers' comp section filled in
+- Printout from the state's Proof of Coverage or Exemption Search
+- Exemption certificate, if they use one
+- Invoices that split labor from materials
+- A new certificate each time their policy renews
+You become the “statutory employer.” Florida law treats the uninsured sub's workers as your employees, so an injury on their crew is a claim against your policy. (Florida Statutes § 440.10)
+Yes. At your premium audit, the carrier may ask for each sub's proof of coverage or exemption. Payments to subs you can't document may be added to your auditable payroll at the sub's class code, and if invoices don't split labor from materials, the auditor may count the full amount. Keeping records all year prevents a surprise audit bill.
+No. Certificates can be outdated, canceled or fake, and a general liability certificate doesn't prove workers' comp. Look the sub up on the state's free Proof of Coverage database (search by name or FEIN) and, for exempt owners, the Exemption Search.
+No. An exemption covers only the officers or LLC members named on it. It is not insurance. An exempt sub who brings even one helper needs a policy for that helper, or that helper becomes your exposure.
+Four things set your premium:
+The biggest piece. Premium is charged per $100 of payroll, so more payroll means more premium. It starts on an estimate and is corrected at the year-end audit.
+Each job gets an NCCI class code with its own rate. Roofing costs far more than office work. Many businesses need more than one code: clerical staff who stay in the office may qualify for Code 8810. If one worker does jobs in different codes, your payroll records must show the split, or the auditor can put all of that pay in the highest-rated code. Wrong codes mean you overpay, or get a bill at audit.
+For eligible employers, your claims history becomes an experience mod. Below 1.00 lowers your premium; above 1.00 raises it.
+Florida uses approved class rates and rating rules, but carriers differ in underwriting guidelines, approved pricing adjustments, credits and eligibility. Quotes for the same business can differ, so comparing carriers pays. (Florida Statutes § 627.211)
+- Start a workplace safety program
+- Keep a drug-free workplace program
+- Report injuries right away
+- Bring injured workers back on light duty when you can
+- Double-check your payroll and job codes for mistakes
+- Keep payroll records split by class code
+- Get proof of coverage from every subcontractor
+- Compare quotes from more than one insurance company
+We compare carriers for general contractors, roofers, electricians, plumbers, HVAC, concrete, framing and tree service contractors, plus non-construction businesses. Get help comparing.
+As an independent Florida broker, GL Insurance Brokers isn't tied to one insurance company. We compare quotes from trusted, top-rated carriers, including:
+Philadelphia Insurance Companies • FrankCrum • AmTrust • Normandy Insurance • Hiscox • MainStreet America • Chubb • NEXT Insurance • Ascendant Commercial Insurance • GEICO • Kemper • Bristol West • National General • AmeriSafe • EMPLOYERS • Berkshire Hathaway GUARD • Markel • Kinsale Insurance
+Many of these same carriers also write general liability policies for Florida businesses, which can often be bundled with your workers' comp coverage for a combined quote.
+Yes. Most Florida businesses are required to maintain workers' compensation insurance. The precise obligation depends on industry classification, total employee count, and the entity's legal structure. (Florida Division of Workers' Compensation)
+Construction employers must carry coverage upon employing one or more workers. Most non-construction employers become subject to the requirement at four or more employees, while agricultural employers must comply once they reach six or more regular workers, or twelve or more seasonal workers. (Florida Division of Workers' Compensation)
+Premiums are based on payroll, the class code rate for each job, and your claims history (experience mod). Florida uses approved class rates and rating rules, but carriers differ in underwriting, pricing adjustments, credits and eligibility, so comparing carriers can lower your price. Employers may also qualify for credits for a certified workplace safety program or a Drug-Free Workplace Program.
+Yes. A construction business with even a single employee is obligated to maintain coverage, a requirement that extends to owners themselves unless an approved exemption has been filed. Florida's construction threshold ranks among the most stringent nationwide. (Florida Division of Workers' Compensation)
+Generally, yes. Florida classifies LLC members and corporate officers as employees for purposes of determining coverage obligations, unless an approved exemption has been filed on that individual's behalf. (Florida Division of Workers' Compensation)
+It depends on entity type and industry. In most non-construction businesses, a sole proprietor is not automatically classified as an employee, though coverage may be elected by filing Form DWC-251 with the Division. Construction businesses are governed by a considerably stricter standard. (Florida Division of Workers' Compensation)
+The employer must notify its insurance carrier prior to commencing work in Florida. If the existing policy does not extend coverage to Florida, a separate Florida policy is required, and Florida must be specifically endorsed on the policy's information page, absent an applicable reciprocity agreement. (Florida Division of Workers' Compensation)
+Yes. Prior to the commencement of work, a general contractor must verify that each subcontractor maintains valid coverage. Absent such coverage, the subcontractor's employees are deemed employees of the general contractor, who then bears direct liability for any resulting benefits. (Florida Division of Workers' Compensation)
+Yes. Florida permits qualifying business owners to apply for an exemption from coverage requirements. An approved exemption removes only the owner from the coverage obligation; any employees of the business must still be covered. (Florida Division of Workers' Compensation)
+The Division may issue a stop-work order, immediately suspending all business operations, in addition to imposing substantial civil penalties. The employer may also become personally liable for an injured worker's medical expenses and lost wages. (Florida Division of Workers' Compensation)
+The Florida Division of Workers' Compensation maintains a public Proof of Coverage database, allowing any party to verify whether a business's coverage is currently active before entering into a business relationship. Owner exemptions are listed separately in the Division's Exemption Search. (Proof of Coverage Database)
+No. Coverage generally extends to injuries and illnesses arising out of and in the course of employment, but Florida law excludes injuries caused primarily by the employee's intoxication or by drugs not prescribed by a physician, and injuries the employee caused on purpose (Florida Statutes § 440.09).
+Notice should be provided as promptly as possible. Florida law generally allows thirty (30) days from the date of the accident, or from the date the injury is discovered to be work-related, to notify the employer; failure to do so may result in denial of the claim. (Florida Statutes § 440.185)
+Within 7 days. Florida law requires the employer to report an injury to its workers' compensation carrier within 7 days of learning about it, and to give the employee a copy of the report. Missing the deadline can bring a state fine of up to $500 for each late report, paid by the employer, not the carrier. (Florida Statutes § 440.185)
+Generally, no. The employer's insurance carrier selects the initial authorized treating physician. If the employee is dissatisfied with that physician, Florida law provides a one-time right to request a change. (Florida Statutes § 440.13)
+In most cases, no. Workers' compensation is generally deemed the exclusive remedy for a work-related injury, precluding a separate civil action against the employer. Narrow exceptions exist, such as circumstances involving an employer's intentional harm.
+Effective cost-control measures include establishing a certified workplace safety program, maintaining a Drug-Free Workplace Program, reporting injuries promptly, returning injured employees to light-duty work when feasible, and periodically auditing payroll figures and job classification codes for accuracy.
+In most cases, yes. Workers' compensation and general liability insurance cover entirely different exposures: workers' comp addresses employee injuries and illnesses, while general liability addresses bodily injury, property damage, and advertising injury claims brought by customers, vendors, or other third parties. Florida law does not require general liability the way it requires workers' comp, but most commercial leases, client contracts, and government projects require proof of both before work can begin.
+See NCCI class codes, rates, and requirements for your specific trade. For the full table of codes and 2026 Florida rates, read Florida Workers' Compensation Class Codes and Rates.
+General Contractors
+Roofing Contractors
+Electrical Contractors
+Plumbing Contractors
+HVAC Contractors
+Concrete Contractors
+Framing Contractors
+Arborists & Tree Service
+We help businesses get workers' comp quotes all across Florida, including:
+Fort Myers
+Cape Coral
+Naples
+Bonita Springs
+Estero
+Punta Gorda
+Lehigh Acres
+Sanibel
+Please note: This page is for general, easy-to-read information only. It is not legal or insurance advice, and it is not a quote or offer of coverage. Florida rules, prices, and coverage details can change and depend on your specific business. Contact us directly for an exact quote.
+Tell us about your business. We'll compare top carriers and find the right coverage at the right price — often with same-day paperwork.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Commercial Auto Insurance in Fort Myers, FL
+URL: https://www.glinsurancebrokers.com/insurance/commercial-auto
+GL Insurance Brokers helps Florida businesses compare commercial auto insurance options for work trucks, commercial vans, bucket trucks, dump trucks, flatbeds and business fleets. In Fort Myers and across Southwest Florida, we start with how your vehicles are actually used.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+A vehicle used for business can face different risks from a personal car. The right policy starts with what you drive, what you carry, who drives it and where the work takes you.
+For Fort Myers and Lee County businesses, a vehicle might travel between job sites in Cape Coral, make service calls in Estero, deliver materials around Bonita Springs, or run longer routes across Southwest Florida. Those details help determine which coverage options to discuss with an insurer.
+Vehicle type, year, make and model
+Business activity and vehicle use
+Drivers and driving history
+Garaging ZIP code and travel radius
+Current limits and contract requirements
+GL Insurance Brokers works with Florida business owners to review their commercial vehicle needs and explore coverage options suited to their operation. Commercial auto often sits alongside:
+General liabilityFor claims from customers and the publicWorkers' compensationFor your employeesUmbrella or excess liabilityFor limits above your auto policyFleet insuranceOnce you run several vehicles
+Commercial auto needs vary by vehicle and use. These are common vehicle categories for local contractors, trades, delivery businesses and fleet operators.
+Contractor Vehicles
+For construction crews, roofers, electricians, plumbers, landscapers and other trades that use pickups to reach jobs and carry work gear.
+Common vehicles: pickups, utility bodies, work trailers
+Service & Delivery
+For HVAC, plumbing, electrical, maintenance, installation, courier and delivery operations with vehicles making repeated business stops.
+Common vehicles: cargo vans, Sprinter-style vans, box trucks
+Heavier Vehicles
+For eligible businesses operating heavier vehicles or hauling materials. Running several vehicles? See our fleet insurance page.
+Common vehicles: dump trucks, bucket trucks, flatbeds
+Bucket trucks and utility vehicles. Vehicles used by electrical contractors, arborists, telecommunications companies and maintenance businesses may require specialized commercial auto underwriting.
+The available coverages depend on the policy, vehicle, business activity and insurer. An agent can help you understand which options may fit your needs.
+Coverage OptionWhat It Is Generally Designed to AddressQuestions to Ask
+Auto liabilityCovered bodily injury or property damage claims the business is legally responsible for arising from an insured vehicle accident.What limits do customer contracts or filings require?
+Comprehensive & collisionCovered damage to the insured vehicle, subject to policy terms, deductibles and exclusions.Is the vehicle financed, leased or costly to replace?
+Uninsured/underinsured motoristMay help with certain injuries caused by a driver who has no insurance or insufficient limits, subject to the policy and applicable law.What options are available for our drivers?
+Hired & non-owned autoMay address certain liability exposures when a business rents vehicles or employees use personal vehicles for business.Do staff run errands or travel between job sites in their own cars?
+Medical payments & other optionsAdditional coverages may be available depending on the policy and circumstances.Which options are available and appropriate for our operation?
+This is a general overview, not a coverage determination or legal advice. Policy wording, limits, exclusions and Florida requirements vary. The issued policy controls.
+There is no single minimum for every business vehicle. The legal requirement depends on the vehicle's weight, how it is used, where it is registered and whether it crosses state lines.
+Vehicle or OperationMinimum Required
+Most vehicles registered in Florida$10,000 personal injury protection (PIP) and $10,000 property damage liability (§ 627.736, § 324.022)
+Commercial motor vehicles, 26,000 to under 35,000 lb gross vehicle weight$50,000 per occurrence, combined bodily injury and property damage (§ 627.7415)
+Commercial motor vehicles, 35,000 to under 44,000 lb$100,000 per occurrence, combined (§ 627.7415)
+Commercial motor vehicles, 44,000 lb or more$300,000 per occurrence, combined (§ 627.7415)
+Interstate for-hire carriers of non-hazardous property, 10,001 lb or more$750,000 under federal rules (49 CFR 387.9)
+These are legal minimums, not recommended limits. Hazardous materials, passenger transport and some for-hire work have different rules, and contracts or lenders often require more.
+When a work vehicle is central to your business, it is worth reviewing how it is titled, who operates it, what it carries and how it is used. A pickup driven to construction sites may present different underwriting questions from a van making deliveries or a truck hauling materials.
+GL Insurance Brokers serves commercial insurance needs for businesses in Fort Myers and throughout Southwest Florida. We can help you organize the details an insurer needs and review how vehicle coverage fits into your broader business insurance program, including general liability by trade and workers' comp by trade for contractors.
+Construction and remodeling contractors
+Roofing, electrical, plumbing and HVAC businesses
+Landscaping and tree service companies
+Delivery, installation and mobile service businesses
+Businesses with multiple company vehicles
+There is no single price that applies to every Fort Myers business. Insurers commonly consider a combination of factors, including:
+Vehicle type, value, weight and repair costs
+Business use, annual mileage and operating radius
+Driver experience, records and assignment of vehicles
+Claims history and requested limits
+Garaging location and applicable underwriting rules
+Whether vehicles carry tools, materials or cargo
+Accurate information helps the insurer evaluate the risk. If a customer, general contractor or lender gave you insurance requirements, share the exact wording before selecting limits.
+We help Florida businesses explore commercial auto insurance options across the region. If your business is nearby, contact us to discuss your vehicle and coverage needs.
+Fort Myers
+Cape Coral
+Estero
+Bonita Springs
+Naples
+Lehigh Acres
+Punta Gorda
+Sanibel
+Answers to common questions from Florida business owners considering coverage for business vehicles.
+There is no single monthly price. The cost depends on the vehicle, how it is used, the drivers, the limits you choose, your claims history and where the vehicle is kept. The reliable way to find your number is a quote based on your own details. Call (239) 898-2323 or request a quote and we will go over it with you.
+It often costs more than a personal policy, because business vehicles are usually on the road more, may carry tools or materials and often need higher liability limits. The difference depends on the vehicle, the drivers and how the vehicle is used.
+Many commercial auto policies allow some personal use of a covered vehicle, but it depends on the policy wording and who is listed as a driver. Tell your agent if a work vehicle is also driven for personal errands so it can be set up correctly.
+It depends on the policy and the trailer. Some trailers need to be listed on the policy to have coverage for damage to the trailer itself. Tell your agent about every trailer you pull, including its size and value.
+You should review commercial coverage if a vehicle is owned or titled to the business, driven by employees, or used regularly for jobs, deliveries or carrying tools and materials. A personal auto policy may restrict or exclude business use.
+Sometimes. Timing depends on the insurer, the vehicle and the information provided. Having the vehicle details, driver information and your current policy ready helps the process move faster.
+Review commercial coverage when a vehicle is owned by the business or used regularly for work, deliveries, service calls, transporting tools or other business operations. The appropriate policy depends on ownership, use, drivers, contracts and insurer rules. A personal auto policy may not cover every business use.
+Yes. Commercial auto coverage may be available for one eligible business vehicle as well as multiple vehicles. Pricing and eligibility depend on the vehicle, business use, drivers and underwriting.
+Depending on the insurer and operation, options may be available for contractor pickups, cargo vans, service vans, box trucks, dump trucks, flatbeds, trailers and other business vehicles.
+It can. Availability depends on the vehicle, its equipment, how it is used and the insurer's underwriting. Physical damage coverage on a commercial auto policy applies to the truck itself. The boom, aerial lift or other mounted equipment is often insured separately under inland marine or contractor's equipment coverage, so ask how each part is covered.
+Not automatically in every policy. Coverage for physical damage to the vehicle is different from coverage for tools, materials or equipment carried inside it. Ask whether inland marine or another coverage may be appropriate for your situation.
+Personal auto policies may restrict or exclude certain business uses. Depending on the exposure, the business may need to discuss hired and non-owned auto liability with an agent.
+Helpful details include the vehicle year, make, model and VIN; garaging ZIP code; business use and travel radius; driver information and driving history; estimated annual mileage; current coverage; and any contract or filing requirements. You can still start a conversation if you do not have every item yet.
+Yes. It can be useful to review vehicle coverage alongside general liability, workers' compensation and umbrella or excess liability, especially when contracts specify insurance limits. Each policy has its own terms and exclusions.
+Please note: Coverage descriptions on this page are general information only and do not constitute legal or insurance advice, nor a quote or offer of coverage. Terms, conditions, exclusions and availability vary by policy and insurer and depend on underwriting. Contact us directly for an accurate, current quote for your specific vehicles and operation.
+Tell us what your business does, which vehicles you operate and where they travel. Talk with GL Insurance Brokers about your work truck, service van or business fleet.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Commercial Fleet Insurance in Fort Myers, FL
+URL: https://www.glinsurancebrokers.com/insurance/commercial-auto-fleet
+When you run several trucks, tractors and trailers, insurance stops being one policy on one vehicle and becomes part of how you manage the fleet. GL Insurance Brokers helps Southwest Florida fleet owners line up the right commercial fleet insurance, keep their records quote-ready and shop more than one market.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+A fleet brings more drivers, more trailers, more contracts and more ways for a loss to happen. Insurers look at the whole operation: how many power units you run, what you haul, where you go, who is behind the wheel and how past claims turned out.
+That is also the main difference between a fleet policy and individual policies. With individual policies, each truck or van has its own policy, renewal date and paperwork. A fleet policy puts every vehicle, driver and coverage on one schedule, usually with one renewal date, so adding or removing a unit is a simple change instead of a new policy. Whether one fleet policy costs less than several individual policies depends on the insurer and your operation, so it pays to compare both.
+Some insurers have programs built just for small fleets, with coverage packages for trucking operations and room for multistate routes and many business types. Others are a better fit for a growing local fleet. Small business fleet insurance works the same way: a contractor, landscaper or delivery business running a handful of pickups and vans can often keep them on one commercial policy. As an independent broker, we compare the options for you instead of sending you to one company.
+Fleet coverage often works hand in hand with general liability, workers' compensation and umbrella or excess liability. For single work trucks and vans, see our commercial auto page.
+Company details and USDOT number, if you have one
+Driver list with license details
+Vehicle and trailer list with VINs and values
+Coverages and limits you need, including any filings
+Three years of loss runs from current and past insurers
+Missing a piece? Call anyway.
+239 898-2323
+Paperwork
+Fleet policy: every vehicle, driver and coverage on one schedule
+Individual policies: a separate policy for each truck or van
+Renewal dates
+Fleet policy: usually one date for the whole fleet
+Individual policies: a different date for each policy
+Adding a truck
+Fleet policy: a simple change to the schedule
+Individual policies: a new policy to set up
+Price
+Fleet policy: depends on the insurer and your operation
+Individual policies: can cost more or less, so we compare both
+Our small fleet coverage is built to be broad. It can cover hundreds of vehicle types in any mix. For example, a landscaper with three cars, four pickups, one dump truck and two vans has a small fleet.
+- Cars
+- Pickup Trucks
+- Mini Vans
+- Cargo Vans
+- Step Vans
+- Bucket Trucks
+- Dump Trucks
+- Tow Trucks
+- Service/Utility Trucks
+- Refrigerated Trucks
+- Flatbed Trucks
+- Stake Trucks
+- Heavy Trucks
+- Tankers
+- Semi-Trucks
+- Box Trucks
+- Straight Trucks
+- And More
+- Limousines & Passenger CarriersWe don’t place
+- Rental Car FleetsWe don’t place
+Our current markets: GL Brokers doesn’t currently place limousines, passenger carriers or rental car fleets.
+These are the coverages fleet owners most often build a policy around. What is available, and at what limits, depends on the insurer and your operation.
+CoverageWhat It Is Generally Designed to DoQuestions to Ask
+Primary auto liabilityCovers injury and damage to others that your trucks cause. The insurer can usually send required state and federal filings so you can operate.What limits do your shippers, brokers and filings require?
+Motor truck cargoCovers the freight you haul, and on some policies extra costs such as debris removal and earned freight.What is the most valuable load you carry?
+Reefer breakdownAdded to cargo coverage for spoiled loads when a refrigeration or heating unit breaks down by accident.Do you haul food, plants or other temperature-sensitive freight?
+General liabilityCovers injury or damage you cause when you are not driving, such as at a loading dock. Many contracts require it.Do your contracts ask for general liability?
+Heavy truck roadside helpHelp when a covered truck is stuck from a breakdown, dead battery, empty tank, flat tire or lockout.Is it offered for your truck type and state?
+Rental and downtimeA temporary replacement after a covered loss, or a daily payment if you can't work while the truck is in the shop.How much does a day off the road cost you?
+Non-trucking liabilityFor owner-operators permanently leased to a motor carrier that provides the primary liability; covers personal, off-dispatch use of the truck.Are any of your drivers leased on to another carrier?
+Hired and non-owned auto (HNOA)Hired auto is liability for vehicles you hire, rent or borrow. Non-owned auto is liability for your business when employees drive their own cars for work. Some business partners require it for every vehicle working for them, owned or not.Do you ever use vehicles you don't own, or do employees run work errands in their own cars?
+This is a general overview, not a coverage determination or legal advice. Policy wording, limits, exclusions and Florida requirements vary. The issued policy controls.
+Physical damage covers your own trucks and trailers. Beyond basic collision and comprehensive, these options can close gaps that catch fleet owners off guard.
+Financed Trucks
+Some policies pay the higher of the truck's actual cash value or the loan balance after a total loss, up to the stated amount, so you aren't left paying off a truck you no longer have.
+After a Loss
+Heavy truck tows are expensive. Some policies pay towing to the nearest qualified repair shop after a covered loss without cutting into the vehicle's coverage.
+Other People's Trailers
+Covers damage to a non-owned trailer in your care under a trailer interchange agreement. The agreement itself usually requires it.
+Occasional Use
+For trailers you lease, rent or borrow now and then without a formal interchange agreement. Usually meant for occasional use only.
+Built-On Gear
+Equipment bolted to the truck, such as loaders or tarping systems, can be included in the vehicle's stated amount. List it so it is counted.
+Special Situations
+If your liability is written elsewhere, you may only need physical damage. Trucks parked for the off-season can often keep comprehensive coverage alone.
+How you run the fleet shows up in what insurers will offer. These habits make your fleet easier to quote and can open more options at renewal.
+Keep your loss runs current. Hold on to three years of claims history with no gaps in coverage. Many insurers want them dated within about 90 days of the policy start date.
+Use your ELD data. Some insurers offer telematics programs that review ELD driving data and may give credit for safe driving.
+Keep driver files up to date. Know who drives which unit and keep their license details on hand. Driver rules differ from one insurer to the next.
+Grow with notice. Tell us before you add a batch of trucks. Fast growth during a policy term can lead an insurer to take a second look. Many fleet programs also have a size limit, so a fleet that outgrows one may need to move to another market.
+There is no single fleet price. Each insurer sets your fleet insurance cost from your vehicles, drivers, cargo, routes and claims. A few choices on your side can still make a difference:
+Start early. Beginning 45 days or more before renewal gives time to compare markets, and some insurers reward early quotes.
+Ask about payment options. Paying in full or by automatic bank payment can lower the cost with some insurers.
+Send one complete package. Missing loss runs or driver details are the most common reason a fleet quote stalls.
+Name every state you run in. Multistate routes change which insurers can quote you.
+Discounts and programs vary by insurer and state. We will tell you which ones apply once we see your details.
+Every insurer sets its own rules for who qualifies for a fleet policy. These points come up most often, so it helps to know where you stand before we shop your fleet.
+Track Record
+Many fleet programs want a few years in business and a few years of prior insurance with no lapse in coverage. A newer business can still get covered, often through a different market.
+Your Operation
+Standard fleet programs are usually built for businesses that drive their own vehicles. If you rent or lease vehicles to others, or charge passengers for rides, you will likely need a specialized program.
+Safety Record
+If you have a USDOT number, insurers check its safety and inspection history before they quote. A clean record opens more options, so it pays to review yours before you shop.
+Loss Runs
+Insurers use your claims history to evaluate fleet risk and determine pricing. Most commercial fleet applications require recent loss runs, often covering the previous three years. If your loss history is under a different business name, include an explanation and supporting policy information.
+Who Is Insured
+Many fleet programs prefer one primary named insured. Related businesses, DBAs, and additional insureds may be accommodated depending on the insurer's underwriting requirements.
+Multiple States
+If trucks are garaged in more than one state, some insurers write a separate policy for each state and need a vehicle list, driver list and coverage choices for each one. If you need federal filings, insurers usually want every vehicle you own and operate on the same program.
+As a local commercial fleet insurance broker, we help fleet owners based in Fort Myers and the surrounding area review coverage for trucks, tractors, trailers, work vans and pickups.
+Fort Myers
+Cape Coral
+Estero
+Bonita Springs
+Naples
+Lehigh Acres
+Punta Gorda
+Sanibel
+Answers to common questions from Florida fleet owners.
+Each insurer draws its own line, so there is no single answer to how many vehicles make a fleet. Some fleet programs start around ten power units, while others treat a handful of vehicles as a fleet. Count trucks, tractors and trailers, then talk with us about which markets fit your size.
+Not always. A fleet policy keeps every vehicle on one schedule with one renewal date, which makes the fleet easier to manage and makes adding a truck a simple change. Some insurers also offer fleet pricing. A small or mixed group of vehicles can still do as well on individual policies, so as your broker we can compare both ways.
+Fleet insurance cost depends on the number and type of vehicles and their values, who drives them and their driving records, what you haul, where and how far you run, the coverages, limits and deductibles you choose, and your claims history. We can't give a price without your details, but a complete submission lets us compare real quotes from more than one market.
+Hired auto covers your business's liability for vehicles it rents, hires or borrows. Non-owned auto covers your business's liability when employees use their own cars for work, such as a run to the supply house or the bank. It generally does not pay for damage to the employee's own car; their personal policy handles that.
+Primary liability protects you while the truck is working under your own authority. Non-trucking liability is for owner-operators leased to a motor carrier that already provides the primary liability; it covers the truck when it is being used for personal, non-business reasons.
+It covers damage to a trailer you do not own while it is in your care under a written trailer interchange agreement. Many of those agreements require it, so check your contracts.
+With some insurers it can. A few offer programs that review driving data from your ELD and may give credit for safe driving habits. Whether it helps, and by how much, depends on the insurer, the state and your own driving data.
+Plan on company details, a driver list, a vehicle and trailer list with VINs and values, the coverages and limits you need, and three years of loss runs from your current and past insurers. Many insurers want loss runs dated within about 90 days of the policy start date.
+A power unit is a motorized vehicle licensed for road use, such as a truck, tractor or van. Trailers are not power units. Many insurers count power units and total vehicles (power units plus trailers) separately when deciding whether your fleet fits a program.
+Often, yes. Many fleet programs prefer one primary named insured. Related businesses, DBAs, and additional insureds may be accommodated depending on the insurer's underwriting requirements.
+Tell us before you add units. Insurers often review a growing policy at renewal and may ask for details on the new vehicles and drivers. Fast growth can lead to a closer look or, in some cases, non-renewal, and a fleet that outgrows one insurer's program may need to move to another market.
+It depends on the insurer and how complete the submission is. A full package with recent loss runs moves fastest, and starting 45 days or more before your renewal gives the most room to compare options.
+Please note: Coverage descriptions on this page are general information only and do not constitute legal or insurance advice, nor a quote or offer of coverage. Terms, conditions, exclusions, discounts and availability vary by policy and insurer and depend on underwriting. Contact us directly for an accurate, current quote for your fleet.
+Tell us how many units you run, what you haul and where you go. GL Insurance Brokers will help you compare fleet coverage options.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Florida Commercial Property Insurance
+URL: https://www.glinsurancebrokers.com/insurance/commercial-property
+Protect your Florida building, equipment, inventory, and income from hurricanes, fire, theft, and vandalism with commercial property coverage compared across multiple carriers.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+Commercial property insurance in Florida (sometimes called business property insurance or building and contents coverage) pays to repair or replace the physical things your business owns or is responsible for: the building itself, your equipment and tools, furniture, computers, inventory, signage, and the improvements you've made to a leased space. If a fire guts your Fort Myers shop, a hurricane tears the roof off your Cape Coral warehouse, or thieves clean out your Naples storefront, commercial property insurance is the policy designed to respond.
+For Florida business owners, property coverage takes more care than almost anywhere else in the country. Hurricane and windstorm exposure, separate named-storm deductibles, flood exclusions, roof age limits, and a shrinking list of carriers willing to write coastal risks all affect what you can buy and what it costs. The right policy is built around how your building is constructed, where it sits, and how long you could survive being closed.
+Commercial property covers damage to your property. Injuries or damage you cause to others are covered by general liability insurance, which is why most Florida businesses carry both, often packaged together in a Business Owner's Policy (BOP).
+No Florida statute requires most businesses to carry commercial property insurance — but lenders, landlords, and contracts usually do.
+- Any commercial mortgage on your building, usually with the lender named as mortgagee
+- Equipment loans and leases on machinery, truck-mounted equipment, and heavy equipment
+- SBA and bank loans secured by business assets or inventory
+- Flood coverage on buildings in FEMA high-risk flood zones with federally backed loans
+- Commercial leases requiring tenants to insure their contents and tenant improvements
+- Landlords requiring proof of coverage before you move in or renew
+- Franchise agreements with minimum property and business income limits
+- Condo and commercial association rules for unit owners
+- Building — the structure you own, including permanently installed fixtures, roof, and systems.
+- Business Personal Property — equipment, tools, furniture, computers, and inventory, whether you own or rent the space.
+- Tenant Improvements — build-outs and upgrades you paid for in a leased space.
+- Covered Perils — fire, lightning, windstorm and hail (subject to your hurricane deductible), theft, vandalism, and sudden water damage from burst pipes.
+- Business Income & Extra Expense (when added) — lost income and continuing expenses while a covered loss keeps you closed.
+- Equipment Breakdown (when added) — sudden mechanical or electrical failure of HVAC, compressors, coolers, and electrical panels.
+- Ordinance or Law (when added) — the extra cost of rebuilding to current Florida Building Code after a major loss.
+- Flood, storm surge, and rising water — usually needs NFIP or private flood insurance
+- Wind on some coastal properties — may require a separate wind-only policy
+- Injuries or damage you cause to others — requires general liability insurance
+- Business vehicles — requires commercial auto insurance
+- Tools and equipment while on job sites or in transit — requires inland marine / contractor's equipment coverage
+- Wear and tear, mold, and gradual leaks or maintenance issues
+- Employee injuries — requires workers' compensation insurance
+Florida commercial property is rated building by building. Two businesses on the same street can pay very different premiums based on construction, roof, and storm protection.
+Rating FactorWhy It Matters in Florida
+Location & distance to coastCoastal Lee, Collier, and Charlotte County properties carry higher wind and surge exposure than inland properties.
+Construction typeMasonry and concrete block buildings typically rate better than wood frame.
+Roof age, shape & materialOlder roofs can mean higher rates, actual cash value roof settlements, or a declined application.
+Wind mitigation featuresImpact windows, hurricane shutters, roof straps, and secondary water barriers can earn credits.
+Year built & code complianceBuildings built to the post-2002 Florida Building Code generally rate better.
+OccupancyA restaurant with open cooking rates differently than an office or a contractor's warehouse.
+Deductible choicesA higher hurricane deductible lowers premium but raises what you pay after a storm.
+Insured value & valuationReplacement cost costs more than actual cash value but pays far more after a loss.
+These factors are general Florida market considerations for illustration only and are not a quote. Your actual premium depends on your specific building, location, occupancy, values, loss history, and the carriers available for your risk. Contact us for an exact, no-obligation quote.
+Most Florida commercial property policies apply a separate hurricane or named-storm deductible, usually a percentage of the building's insured value (commonly 2%–5%) instead of a flat dollar amount. On a $1,000,000 building, a 5% deductible means the first $50,000 of a hurricane loss is yours.
+Standard commercial property forms exclude flood, including storm surge and rising water. Flood coverage usually comes from a separate policy: the FEMA National Flood Insurance Program offers up to $500,000 of building and $500,000 of contents coverage for commercial properties, and private flood carriers can write higher limits. Some property forms or endorsements do add flood, so check what yours says.
+When private carriers won't write wind on a coastal property, Citizens Property Insurance Corporation, Florida's state-created insurer under Florida Statutes § 627.351(6), offers commercial property and commercial wind coverage for eligible risks.
+After Hurricane Ian, many Southwest Florida businesses had building coverage but no business income coverage, leaving payroll and rent uncovered for months. Business income and extra expense coverage is one of the most important additions for any Florida business that can't operate without its location.
+We write commercial property insurance for owners and tenants across nearly every type of Florida business, including:
+Shops, yards, and warehouses holding tools, materials, and equipment for roofers, electricians, plumbers, HVAC, and general contractors. Equipment that leaves the shop is best covered by an inland marine policy alongside your property coverage.
+Inventory, fixtures, signage, and storefront glass for retailers that can't afford to lose a season's stock to fire, theft, or wind.
+Kitchen equipment, coolers, food spoilage, and tenant build-outs, with equipment breakdown and business income coverage for the days you can't open.
+Computers, furniture, records, and leasehold improvements for medical, legal, real estate, and other professional offices.
+Buildings, machinery, raw materials, and finished goods, including stock stored for customers.
+Owners of strip centers, office buildings, and mixed-use properties who need building coverage, loss of rental income, and lender-compliant limits.
+GL Insurance Brokers isn't tied to a single carrier. As an independent Florida commercial property broker, we compare admitted carriers, surplus lines markets, and Citizens, then line the quotes up side by side so you see more than the price.
+We compare the all-other-perils deductible and the hurricane or named-storm deductible. In Florida the hurricane deductible is usually a percentage of the building's insured value, so a higher limit also raises what you pay after a storm.
+Many Florida policies pay older roofs at actual cash value, or by a roof payment schedule that pays less each year the roof ages. We show you which quote does what.
+Coinsurance clauses, protective safeguard requirements (like working alarms or sprinklers), vacancy limits, and exclusions vary by carrier. We point them out before you bind, not after a storm.
+Having these ready helps us approach the right carriers and avoid underwriting delays.
+- Year built
+- Roof age and material
+- Electrical, plumbing, and HVAC updates
+- Construction type
+- Occupancy (what the business does in the building)
+- Protection systems, such as sprinklers, alarms, and shutters or impact windows
+- Distance from the coast
+- Wind mitigation report
+- Four-point inspection (roof, electrical, plumbing, HVAC)
+- Property condition report
+- Recent photos of the building and roof
+No Florida statute requires most businesses to buy commercial property insurance. In practice, though, any lender financing your building or equipment will require it, usually with the lender named as mortgagee or loss payee, and most commercial leases require tenants to insure their own contents and tenant improvements. If your building sits in a FEMA high-risk flood zone and has a federally backed loan, flood insurance is required as well.
+Usually, but read the details. Many Florida commercial property policies cover windstorm and hurricane damage subject to a separate, percentage-based hurricane or named-storm deductible. Some coastal properties can only get wind coverage through a separate wind-only policy or through Citizens. Storm surge and rising water are flood losses, which are excluded from standard property policies and require separate flood insurance.
+Not under a standard form. Standard commercial property policies exclude flood, including storm surge. Flood coverage is usually purchased separately, either through the FEMA National Flood Insurance Program, which offers up to $500,000 on a commercial building and up to $500,000 on its contents, or through a private flood carrier that may offer higher limits and business income coverage. Some property forms or endorsements add flood, so check your policy.
+A hurricane or named-storm deductible is usually a percentage of the building's insured value, commonly 2% to 5% and sometimes higher on the coast, rather than a flat dollar amount. On a building insured for $1,000,000, a 5% deductible means the first $50,000 of a hurricane loss is paid by the owner. Choosing a lower percentage raises the premium, so it's worth comparing both options before you bind.
+You still have options. Surplus lines carriers often write coastal, older, or hard-to-place Florida buildings that standard carriers decline. If eligible coverage isn't available in the private market, Citizens Property Insurance Corporation, created under Florida Statutes § 627.351(6), offers commercial property and commercial wind policies.
+Under Florida Statutes § 627.70132, notice of an initial or reopened property claim must be given to your insurer within 1 year after the date of loss, and notice of a supplemental claim within 18 months. Your policy may also require prompt notice, so report damage as soon as it's safe to do so and document everything with photos.
+Replacement cost pays to repair or replace damaged property with new property of like kind and quality, without deducting for depreciation. Actual cash value pays replacement cost minus depreciation, which usually means a much smaller check on older roofs, equipment, and buildings. Many Florida carriers now settle older roofs at actual cash value even on replacement cost policies, so it's important to check your roof settlement terms.
+You can end up paying part of a covered loss yourself. Most commercial property policies have a coinsurance clause, commonly 80%, that requires you to insure the building for at least that share of its full value. If you carry less, the claim is cut in proportion. Example: a building that would cost $1,000,000 to rebuild, with 80% coinsurance, should be insured for at least $800,000. Insured for $600,000, a $200,000 loss pays about $150,000 (600 ÷ 800 of the loss), less the deductible. Replacement cost coverage only helps if the limit is high enough, and actual cash value pays less on older property. Base the limit on a current replacement cost valuation, not the purchase price or tax value, and update it at each renewal. Ask whether an agreed value option, which suspends coinsurance, is available.
+Only if you add business income coverage. Business income and extra expense coverage replace lost net income and pay continuing expenses like payroll, rent, and loan payments while a covered loss keeps your business closed or limited, plus extra costs like a temporary location. Note that business income coverage is triggered by a covered physical loss, so income lost from flood damage is only covered if your flood policy includes it.
+Usually, yes. Your landlord's policy covers the building, not your equipment, inventory, furniture, or the tenant improvements you paid for. Most Florida commercial leases require tenants to carry their own property coverage, along with general liability insurance naming the landlord as additional insured.
+Insurers in Florida are regulated by the Florida Office of Insurance Regulation. If you have a problem with a claim, the Florida Department of Financial Services, Division of Consumer Services offers free help and mediation for property insurance disputes.
+Only part of it is automatic. Florida law requires every insurer that writes property insurance here to cover catastrophic ground cover collapse: a sudden collapse of the ground that seriously damages the building and leads to it being condemned and ordered vacated. Broader sinkhole coverage is not automatic, but insurers must make it available for an additional premium, so ask us to check whether your policy includes it. (Florida Statutes § 627.706)
+We help business owners get commercial property insurance quotes throughout the state of Florida, including:
+Fort Myers
+Cape Coral
+Naples
+Bonita Springs
+Estero
+Punta Gorda
+Lehigh Acres
+Sanibel
+Please note: This page is for general educational and informational purposes only and does not constitute legal or insurance advice, nor a quote or offer of coverage. Florida insurance requirements, coverage terms, deductibles, and pricing vary by carrier, property, and individual business circumstances, and change over time. Contact us directly for an accurate, current quote for your specific business.
+Tell us about your building, equipment, and inventory and we'll compare carriers to find the right coverage, deductibles, and price for your Florida business.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## Florida Excess Liability Insurance
+URL: https://www.glinsurancebrokers.com/insurance/excess-liability
+Determining how much excess liability coverage your Florida business needs depends on several factors, including your underlying policy limits, contract requirements, and overall risk exposure. This guide explains those factors in plain language and connects you with a fast, free quote.
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+Excess liability insurance adds an extra layer of financial protection when the limits on your underlying liability policy have been reached. If a serious accident or lawsuit results in damages that exceed your primary coverage, an excess liability policy helps pay the remaining costs. This additional coverage can help protect your business and assets by covering expenses such as medical bills, property damage, legal fees, and court judgments that go beyond the limits of your standard policy.
+Sits on Top
+It is an additional layer of insurance stacked on top of an underlying policy, such as commercial general liability, commercial auto, or a homeowner’s policy.
+Follow-Form Coverage
+Excess policies typically "follow form," meaning they match the exact terms, conditions, and exclusions of the primary policy they supplement. They do not expand the types of incidents covered but simply provide more funds.
+How Does Excess Liability Insurance Pay Claims?
+Excess liability insurance generally begins paying covered claims after the applicable underlying insurance limits have been exhausted, subject to the terms and conditions of the excess policy. Depending on the policy, deductibles, self-insured retentions, and specific attachment requirements may apply. Review the underlying policies and excess policy together to understand when additional coverage responds.
+High-Risk Exposures
+Standard primary liability policies usually cap out at $1 million to $2 million. Severe lawsuits can easily exceed this, putting your personal wealth or business assets at risk.
+Contract Requirements
+Businesses frequently purchase excess liability policies to satisfy the higher limit requirements of landlords, lenders, or government and commercial clients.
+Protects Assets
+Excess liability coverage helps shield your business assets, personal savings, and future income from a judgment that exceeds your primary policy limits.
+Excess liability and umbrella insurance are both forms of additional liability protection that sit above your primary policies — general liability, commercial auto, and employer's liability — and pay out once those underlying limits are exhausted. Rather than replacing your existing coverage, an umbrella or excess policy adds a second, larger layer of protection on top of it, typically in increments of $1,000,000.
+No. Unlike workers' compensation or Florida's baseline auto insurance rules, there is no Florida statute that mandates umbrella or excess liability coverage for businesses or individuals generally. The requirement almost always comes from contracts instead — construction agreements, municipal and government contracts, commercial leases, and lender agreements routinely require $1,000,000 to $5,000,000 in umbrella coverage as a condition of doing business.
+Vehicles are a common source of large liability claims. The more vehicles, drivers and miles a business has, and the heavier the trucks, the greater the chance of a claim that goes past the auto policy limit. Umbrella carriers usually require a minimum auto liability limit underneath, and the umbrella limit should reflect the size of the fleet, the type of driving or hauling, and any limits your contracts require. See our commercial auto and fleet insurance pages for the auto layer an umbrella sits above.
+Most Florida umbrella carriers require specific minimum limits on your underlying policies before they'll issue a policy on top of them — commonly at least $1,000,000 in general liability, $1,000,000 in commercial auto liability (or $250,000/$500,000 bodily injury for personal auto), and equivalent employer's liability limits under your workers' compensation policy. If any underlying policy falls below the carrier's required floor, the umbrella may not respond to a claim at all.
+There is no single price. The cost depends on your industry, the number and type of vehicles, payroll, the limits on your underlying policies, your claims history and each carrier's appetite for your type of business. Call (239) 898-2323 or request a quote and we will go over it with you.
+The terms are often used interchangeably, but they aren't always identical. A true umbrella policy can broaden coverage beyond what your underlying policies provide, subject to a self-insured retention. A pure excess liability policy simply follows the exact terms of the underlying policy and adds limit on top of it, without broadening coverage.
+Sometimes. A genuine umbrella policy can extend to certain claims excluded or capped by the underlying policy — for example, some personal and advertising injury claims — subject to a self-insured retention the policyholder pays out of pocket.
+Umbrella and excess liability policies generally sit over the employer's liability portion of a workers' compensation policy, not over the statutory workers' comp benefits themselves, which are usually paid without a cap under Florida law.
+Yes, very commonly. Florida construction, municipal, and government contracts frequently require $1,000,000 to $5,000,000 in commercial umbrella coverage as a condition of the contract, on top of required general liability, commercial auto, and workers' compensation limits.
+Under Florida Statutes § 768.81(6), as amended by 2023's House Bill 837, a party found more than 50 percent at fault for their own injury generally cannot recover any damages at all — but an injured party found 50 percent or less at fault still recovers damages reduced by their share of fault, which can be substantial in a serious injury case.
+Florida's dangerous instrumentality doctrine can hold a vehicle's owner liable for damages caused by anyone driving it with permission. Florida Statutes § 324.021(9)(b)3. limits that liability for an owner who is a natural person and lends the vehicle: up to $100,000 per person and $300,000 per incident for bodily injury and $50,000 for property damage, plus up to $500,000 more in economic damages if the driver is uninsured or carries less than $500,000 in combined limits. Similar limits apply to short-term rental and lease companies. Under § 324.021(9)(c)1., these limits do not apply to an owner whose vehicles are used for commercial activity in the ordinary course of business, other than a rental company, and they never limit an owner's liability for its own negligence.
+No. Excess UM/UIM coverage is generally not automatic on an umbrella policy — it typically must be specifically requested and added. Under Florida Statutes § 627.727, Florida requires insurers to offer UM/UIM coverage on the underlying auto policy, and a policyholder can only reduce or reject it in writing.
+A self-insured retention is the amount a policyholder must pay out of pocket on a claim that falls within the umbrella's broadened coverage, before the umbrella policy responds. It functions similarly to a deductible, but typically applies only to those broadened, non-underlying claims.
+Generally, no. Personal umbrella policies typically exclude liability arising from business activities, even a business run from a home office. A Florida resident operating a consulting practice, a daycare, or a short-term rental out of their home generally needs a separate commercial umbrella policy.
+General contractors and subcontractors, roofers, electrical and plumbing contractors, trucking and fleet operators, hospitality and restaurant businesses, real estate and property management companies, and any business whose contracts require high liability limits tend to carry umbrella coverage most often. See our Florida commercial vehicle insurance page for how fleet size and vehicle weight affect the underlying auto liability layer an umbrella would sit above.
+There's no single statutory answer, but common guidance is to carry coverage at least equal to your net worth plus several years of income or revenue, and to match whatever your largest contracts or highest-value client relationships require.
+Only in specific policy forms. Some umbrella policies include "drop-down" coverage, meaning the umbrella will respond (subject to a self-insured retention) even if an underlying policy doesn't cover a particular claim at all. Other, narrower excess liability forms will only pay after the specific underlying policy limit is exhausted.
+Umbrella and excess liability policies generally exclude professional errors and omissions, most intentional acts, contractual obligations the policyholder voluntarily assumed beyond what the underlying policy covers, and, for personal umbrella policies, business-related activities entirely.
+Please note: This page is for general educational and informational purposes only and does not constitute legal or insurance advice, nor a quote or offer of coverage. Umbrella and excess liability requirements, underlying minimums, and costs vary by carrier and individual circumstances, and change over time. Contact us directly for an accurate, current quote for your specific business or household.
+Tell us about your business or household, and we'll match you with the right coverage and the right price.
+239 898-2323
+Get a Quote
+Call Agent
+Get a Quote
+
+## About Us
+URL: https://www.glinsurancebrokers.com/about
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+About GL Insurance Brokers
+My name is Alexander Farr, and I am the owner of GL Insurance Brokers, a commercial insurance agency specializing in General Liability, Workers' Compensation, and Commercial Auto coverage for small businesses and contractors throughout Florida.
+As a longtime resident of Southwest Florida, I have proudly called the Fort Myers area home for more than 30 years. I graduated from Estero High School, after which I served four years in the United States Army as a Missile Technician. Following my military service, I attended Florida Gulf Coast University and earned a degree in Business Management.
+For the past eight years, I have built my career in the insurance industry with a focus on commercial insurance solutions. My specialty is helping small businesses, contractors, and entrepreneurs secure the coverage they need to protect their operations, satisfy contract requirements, and grow with confidence.
+Whether you're a startup, an established contractor, or a growing company, I work directly with clients to identify risks and find coverage solutions that fit their specific needs.
+At GL Insurance Brokers, I believe insurance should be straightforward and accessible. My goal is to provide fast quotes, competitive rates, and personalized service from a knowledgeable professional who understands the unique challenges business owners face.
+My military background, business education, and years of industry experience have shaped my commitment to integrity, reliability, and exceptional customer service — the responsive, one-on-one support that large call centers simply cannot match.
+What You Get
+Call directly. No call center. No rotating agents.
+Quotes benchmarked across top-rated carriers to find the right price.
+Integrity, reliability, and exceptional customer service.
+Call Agent
+Get a Quote
+
+## Contact Us
+URL: https://www.glinsurancebrokers.com/contact
+Licensed agents answering 8 AM – 7 PM, 7 days a week
+Business Name
+Contact Name
+Phone Number
+Email Address
+What do you need covered? (optional)
+Thank you. Agent Alexander Farr has been assigned to your request. You’ll receive a reply within 24 hours.
+- Request receivedJust now
+- Agent assignedAlexander Farr
+- Reply to youWithin 24 hours
+Call us directly and speak with a licensed Florida insurance agent.
+239-898-2323
+Monday – Sunday
+8:00 AM – 7:00 PM
+- We receive your quote request and identify the best carriers for your needs.
+- A specialist contacts you within one business day with competitive options.
+- We answer your questions and help you choose the right coverage.
+- We bind coverage and get you protected — often same day.
+None of this is required to start a conversation — but having it to hand turns a two-day quote into a same-day one.
+- What your crew actually does on a normal day. Classification drives your rate more than anything else, and it follows the real work rather than what is printed on the licence.
+- Annual payroll, split by type of work. Workers' compensation is priced per $100 of payroll, so a rough split between field and office is enough to get close.
+- Gross annual receipts. This is normally the exposure basis for general liability.
+- Your current declarations page, if you already carry coverage. It tells us your limits, your carrier and your renewal date in one glance.
+- Loss runs for the last three to five years. Carriers will ask, and a clean history is worth real money.
+- Vehicle list with VINs and drivers, if you need commercial auto.
+- Any certificate requirements you have been handed — required limits, additional insured wording, waiver of subrogation. We would rather match the contract the first time.
+We are based in Fort Myers and write commercial coverage throughout the State of Florida. Most of our work sits in the Southwest Florida corridor — Lee, Collier and Charlotte counties — where we know the permitting offices, the carriers who actually want contractor business, and the certificate requirements that come up again and again.
+That includes Fort Myers, Cape Coral, Naples, Bonita Springs, Estero, Punta Gorda, Lehigh Acres and Sanibel. If you are outside that corridor but still in Florida, call anyway — we write statewide.
+GL Insurance Brokers is an independent, veteran-owned brokerage. Because we are independent we are not tied to one carrier's appetite, which matters a great deal in Florida construction where a single carrier declining your class code can otherwise stop the process dead. More about who we are.
+A specialist contacts you within one business day. If you need a certificate urgently to get on a job, call (239) 898-2323 rather than using the form — we can often turn a certificate around the same day.
+No. Quotes are free and there is no obligation. We would rather tell you your current policy is already competitive than move you for the sake of it.
+In Florida construction, yes. Chapter 440 of the Florida Statutes requires coverage from the first employee for construction businesses. Non-construction employers reach the requirement at four employees. Officer exemptions exist but are limited, and they do not cover your crew.
+Yes, and you should ask us to. Most Florida contracts require both, the two policies are priced off related information, and quoting them together usually shortens the whole process considerably.
+Call Agent
+Get a Quote
