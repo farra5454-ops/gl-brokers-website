@@ -20,6 +20,7 @@
 <meta name="twitter:description" content="Workers' comp for contractors in Fort Myers, Cape Coral, Lehigh Acres, Estero, Bonita Springs, Sanibel, Naples and Punta Gorda. Local rules and free quotes.">
 <meta name="twitter:image" content="https://www.glinsurancebrokers.com/assets/images/og-share.jpg">
 
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does one workers' comp policy cover jobs in Lee, Collier and Charlotte counties?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Workers' comp is written by state, not by county, so one Florida policy covers your crew's jobs in all three. If you take work outside Florida, call us before the job starts, because the policy may need to be changed."}}, {"@type": "Question", "name": "Do I need proof of workers' comp to pull a permit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Florida requires employers to show proof each time they apply for a building permit (Fla. Stat. § 440.103). That means a certificate of coverage from your carrier, a valid state exemption certificate or proof of approved self-insurance."}}, {"@type": "Question", "name": "Can I exempt myself from workers' comp as an owner?", "acceptedAnswer": {"@type": "Answer", "text": "Often, if your business is a corporation or LLC. In construction, no more than three officers can be exempt, and each must own at least 10% of the company (Fla. Stat. § 440.02). The exemption lasts two years and covers only the person named on it, never your employees. An exempt owner who gets hurt on the job cannot collect workers' comp benefits (Fla. Stat. § 440.05)."}}, {"@type": "Question", "name": "What happens if my subcontractor has no workers' comp?", "acceptedAnswer": {"@type": "Answer", "text": "You can be responsible for his injured employees. Under Fla. Stat. § 440.10, a contractor who sublets work must cover a subcontractor's employees unless that subcontractor already has coverage. Get his certificate of insurance, and a copy of any exemption, before work starts."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"InsuranceAgency","name":"GL Insurance Brokers","url":"https://www.glinsurancebrokers.com","logo":"https://www.glinsurancebrokers.com/assets/images/logo.png","telephone":"+1-239-898-2323","areaServed":{"@type":"State","name":"Florida"},"address":{"@type":"PostalAddress","addressLocality":"Fort Myers","addressRegion":"FL","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"19:00"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.glinsurancebrokers.com/"},{"@type":"ListItem","position":2,"name":"Workers' Compensation by City","item":"https://www.glinsurancebrokers.com/wc-contractor-cities/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Workers' Compensation Insurance by City","itemListElement":[{"@type":"ListItem","position":1,"name":"Fort Myers Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/fort-myers"},{"@type":"ListItem","position":2,"name":"Cape Coral Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/cape-coral"},{"@type":"ListItem","position":3,"name":"Lehigh Acres Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/lehigh-acres"},{"@type":"ListItem","position":4,"name":"Estero Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/estero"},{"@type":"ListItem","position":5,"name":"Bonita Springs Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/bonita-springs"},{"@type":"ListItem","position":6,"name":"Sanibel Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/sanibel"},{"@type":"ListItem","position":7,"name":"Naples Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/naples"},{"@type":"ListItem","position":8,"name":"Punta Gorda Workers' Comp Insurance","url":"https://www.glinsurancebrokers.com/wc-contractor-cities/punta-gorda"}]}</script>
@@ -47,6 +48,16 @@
 .wc-ct .wc-ct-strip{max-width:1080px;margin:28px auto 0;padding:10px 16px;background:#eef2f9;border-left:3px solid var(--gold-500);border-radius:0 6px 6px 0;font-size:.95rem;line-height:1.5;color:var(--ink-soft)}
 .wc-ct .wc-ct-strip a{color:var(--navy-900);font-weight:600}
 main h1,main h2,.cta-band h2{text-wrap:balance}
+/* Phone view for the permit table: each city becomes a stacked card (same as the general liability cities page) */
+@media (max-width: 760px){
+  .table-wrap:has(.wc-ct-table){overflow:visible;border:0;border-radius:0;background:transparent;}
+  .wc-ct-table, .wc-ct-table tbody{display:block;min-width:0 !important;width:100%;background:transparent;}
+  .wc-ct-table tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+  .wc-ct-table tr{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:14px 16px;margin:0 0 14px;}
+  .wc-ct-table td{display:block;border:0;padding:4px 0;font-size:.97rem;line-height:1.5;}
+  .wc-ct-table td.wc-ct-city{font-size:1.12rem;padding:0 0 8px;border-bottom:1px solid var(--line-soft);margin-bottom:8px;}
+  .wc-ct-table td[data-label]::before{content:attr(data-label);display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);font-weight:600;margin-bottom:2px;}
+}
 </style>
 </head>
 <body>
@@ -110,11 +121,11 @@ main h1,main h2,.cta-band h2{text-wrap:balance}
 </section>
 <section>
   <div class="wrap wc-ct">
-    <div class="section-head reveal"><h2>Workers' Compensation Insurance by&nbsp;City</h2></div>
+    <div class="section-head reveal"><h2>How Florida Workers' Comp Works for Contractors</h2></div>
     <div class="wc-ct-intro reveal">
       <p>Florida is stricter than most states on this point. Under Chapter 440 of the Florida Statutes, a construction business needs workers' compensation coverage from its <strong>first employee</strong>. Non-construction employers get to four employees before the requirement bites. There is no grace period and no small-crew exemption, and officers can only exempt themselves within tight limits.</p>
       <p>The part that costs Southwest Florida contractors the most money is subcontractor liability. If you hire a sub who does not carry his own coverage, his injured worker becomes <em>your</em> claim and his payroll gets added to <em>your</em> audit. Collecting certificates before the work starts is not paperwork. It is the difference between a clean audit and a five-figure surprise.</p>
-      <p>We write workers' comp for contractors in Fort Myers, Cape Coral, Lehigh Acres, Estero, Bonita Springs, Sanibel, Naples and Punta Gorda. Choose your city below for local staffing patterns, the class codes that usually apply, and the exemption rules that matter most in that market.</p>
+      <p>We write <a href="/insurance/workers-compensation">workers' comp insurance</a> for contractors in Fort Myers, Cape Coral, Lehigh Acres, Estero, Bonita Springs, Sanibel, Naples and Punta Gorda. Choose your city below for local staffing patterns, the class codes that usually apply, and the exemption rules that matter most in that market.</p>
     </div>
   </div>
 </section>
@@ -136,6 +147,45 @@ main h1,main h2,.cta-band h2{text-wrap:balance}
       <a class="wc-ct-card" href="/wc-contractor-cities/punta-gorda"><span class="wc-ct-name">Punta Gorda Workers&#39; Comp Insurance</span><span class="wc-ct-county">Charlotte County</span><span class="wc-ct-desc">Historic-district renovation, marine crews and Charlotte County permitting</span></a>
     </div>
     <p class="wc-ct-strip">Most contractors carry both workers&#39; comp and general liability. See <a href="/gl-contractor-cities/">General Liability by City</a>, <a href="/wc-contractor-class-codes/">Workers&#39; Comp by Trade</a> or <a href="/gl-contractor-class-codes/">General Liability by Trade</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Who Issues Your Permit?</h2>
+      <p class="lede">You need proof of workers' comp, or a valid exemption, to pull a building permit in any of these cities. This is the office that will ask for it.</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="data-table wc-ct-table">
+        <caption class="sr-only">Permit offices for contractors by city</caption>
+        <tr><th scope="col">City</th><th scope="col">County</th><th scope="col">Who Issues Permits</th></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/fort-myers" style="font-weight:700;">Fort Myers</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Fort Myers inside city limits; Lee County outside them</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/cape-coral" style="font-weight:700;">Cape Coral</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">The city's own building division</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/lehigh-acres" style="font-weight:700;">Lehigh Acres</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">Lee County (no city government)</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/estero" style="font-weight:700;">Estero</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">Village of Estero inside village limits</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/bonita-springs" style="font-weight:700;">Bonita Springs</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Bonita Springs inside city limits</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/sanibel" style="font-weight:700;">Sanibel</a></td><td data-label="County">Lee</td><td data-label="Who issues permits">City of Sanibel</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/naples" style="font-weight:700;">Naples</a></td><td data-label="County">Collier</td><td data-label="Who issues permits">City of Naples inside city limits; Collier County for unincorporated areas like North Naples and Golden Gate</td></tr>
+        <tr><td class="wc-ct-city"><a href="/wc-contractor-cities/punta-gorda" style="font-weight:700;">Punta Gorda</a></td><td data-label="County">Charlotte</td><td data-label="Who issues permits">City of Punta Gorda or Charlotte County, depending on the job location</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Florida Workers' Comp Questions</h2></div>
+    <div class="ca-faq-cols">
+      <div class="faq-list">
+<div class="faq-item"><button class="faq-q">Does one workers' comp policy cover jobs in Lee, Collier and Charlotte counties?<span class="plus"></span></button><div class="faq-a"><div class="faq-a-inner"><p>Yes. Workers' comp is written by state, not by county, so one Florida policy covers your crew's jobs in all three. If you take work outside Florida, call us before the job starts, because the policy may need to be changed.</p></div></div></div>
+<div class="faq-item"><button class="faq-q">Do I need proof of workers' comp to pull a permit?<span class="plus"></span></button><div class="faq-a"><div class="faq-a-inner"><p>Yes. Florida requires employers to show proof each time they apply for a building permit (Fla. Stat. &sect; 440.103). That means a certificate of coverage from your carrier, a valid state exemption certificate or proof of approved self-insurance.</p></div></div></div>
+      </div>
+      <div class="faq-list">
+<div class="faq-item"><button class="faq-q">Can I exempt myself from workers' comp as an owner?<span class="plus"></span></button><div class="faq-a"><div class="faq-a-inner"><p>Often, if your business is a corporation or LLC. In construction, no more than three officers can be exempt, and each must own at least 10% of the company (Fla. Stat. &sect; 440.02). The exemption lasts two years and covers only the person named on it, never your employees. An exempt owner who gets hurt on the job cannot collect workers' comp benefits (Fla. Stat. &sect; 440.05).</p></div></div></div>
+<div class="faq-item"><button class="faq-q">What happens if my subcontractor has no workers' comp?<span class="plus"></span></button><div class="faq-a"><div class="faq-a-inner"><p>You can be responsible for his injured employees. Under Fla. Stat. &sect; 440.10, a contractor who sublets work must cover a subcontractor's employees unless that subcontractor already has coverage. Get his certificate of insurance, and a copy of any exemption, before work starts.</p></div></div></div>
+      </div>
+    </div>
   </div>
 </section>
 
