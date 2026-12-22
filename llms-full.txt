@@ -73,7 +73,7 @@ The text of each main page, copied from the website. Use the page URL to cite th
 
 ## Commercial Insurance in Florida
 URL: https://www.glinsurancebrokers.com/insurance/
-Four lines of commercial coverage for Florida contractors and business owners — what each one actually does, where it stops, and which gaps sit between them.
+Five lines of commercial coverage for Florida contractors and business owners — what each one actually does, where it stops, and which gaps sit between them.
 Licensed agents answering 8 AM – 7 PM, 7 days a week
 Most Southwest Florida businesses that call us need more than one policy, and the useful question is rarely “which one do I buy” but “where does one stop and the next begin.” The five lines below are the ones we write most, and the boundaries between them are where uncovered claims tend to live.
 The clearest example: general liability covers the public and other people's property, and workers' compensation covers your own employees. Neither one covers the other. A contractor who buys general liability alone and puts one employee on a Florida construction site is uninsured for the exposure most likely to bankrupt him — and is also in breach of Chapter 440.
@@ -95,12 +95,19 @@ Vehicles titled to the business, plus hired and non-owned exposure when an emplo
 Your building, equipment, inventory, and tenant improvements against fire, wind, and theft. Flood is always a separate policy.
 - Excess / Umbrella Liability Insurance
 Sits on top of your general liability and auto limits. Increasingly required by name on larger commercial and municipal contracts.
+Which coverage do I need? Find what sounds like your business. Most owners match more than one.
+- You have employees, or do construction work: start with Workers' Compensation
+- A client or GC wants a certificate of insurance: start with General Liability
+- Your business owns a truck or van, or employees drive for work: start with Commercial Auto
+- You run several business vehicles: start with Fleet Insurance
+- You own a building, equipment or inventory: start with Commercial Property
+- A contract asks for higher limits than you carry: start with Excess / Umbrella Liability
 If you are a contractor, the detail that matters is usually your classification and your local market. We keep dedicated pages for both:
 - Workers' Comp by contractor trade — NCCI codes and Florida advisory rates
 - General Liability by contractor trade — classification and cost drivers
 - Workers' Comp by city — eight Southwest Florida markets
 - General Liability by city — eight Southwest Florida markets
-Or call (239) 898-2323 and we will quote the whole programme at once.
+Or call (239) 898-2323 and we will quote the whole program at once.
 Tell us about your business, and we'll match you with the right coverage at the right price.
 239 898-2323
 Get a Quote
