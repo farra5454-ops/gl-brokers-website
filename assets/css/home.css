@@ -1044,3 +1044,16 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 .ax-fig figcaption{margin-top:22px;display:flex;align-items:center;gap:10px;font:500 11px/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#f0d38f;}
 .ax-fig figcaption::before{content:"";width:24px;height:1px;background:#d9a835;}
 @media (max-width:760px){.ax::before{--ax-inset:8px;--ax-tick:16px;}.ax::before{outline-offset:3px;}}
+
+/* Alexander Farr rebrand (approved by Alex 2026-12-29): name over "Insurance Broker" */
+.brand-two{ display:flex; flex-direction:column; gap:5px; white-space:nowrap; }
+.brand-two small{ font:500 16px/1 var(--serif); letter-spacing:0; }
+@media (max-width:640px){ .brand-two small{ font-size:14px; } }
+@media (min-width:981px){ .footer-rule::before{ margin-left:calc(223px + var(--shift) + 18px); } } /* gold line starts after the wider name */
+/* The name starts on the banner text's left edge: same sums as the banner (drawn at 95%, a quarter closer to the edge).
+   Narrow windows have no room for the circle beside it, so there the circle sits on that edge. */
+@media (min-width:981px){
+  .site-header{ --name-line:calc(max(0px, 50% - 627px) + .95*clamp(18px, 4vw, 56px) + .95*min(0px, (1148px - 100vw)/8)); }
+  .site-header .brand{ left:calc(var(--name-line) - 4px); }
+}
+@media (min-width:1340px){ .site-header .brand{ left:calc(var(--name-line) - 58px); } }

@@ -1634,3 +1634,13 @@ section.navy.about-why{ background:radial-gradient(120% 160% at 15% 0%, #123262 
   .site-footer .footer-bottom-links{ display:contents; }
   .site-footer .footer-bottom a{ display:inline-block; padding:12px 0; margin:-12px 0; }
 }
+
+/* Alexander Farr rebrand (approved by Alex 2026-12-29): name over "Insurance Broker" */
+.brand-two{ display:flex; flex-direction:column; gap:5px; white-space:nowrap; }
+.brand-two small{ font:500 16px/1 var(--font-display); letter-spacing:0; }
+@media (max-width:640px){ .brand-two small{ font-size:14px; } }
+@media (min-width:981px){ .footer-rule::before{ margin-left:calc(223px + var(--shift) + 18px); } } /* gold line starts after the wider name */
+/* Tablets: smaller name so the logo is no wider than the old one */
+@media (min-width:761px) and (max-width:980px){ .brand-two{ font-size:19px; } .brand-two small{ font-size:13px; } }
+/* Wide screens: the name starts on the page text's left edge, the circle hangs in the margin */
+@media (min-width:1300px){ .site-header .nav-inner > .brand{ margin-left:calc(max(0px, (100cqw - 1180px) / 2) - 34px); } }
