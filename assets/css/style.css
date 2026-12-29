@@ -1480,15 +1480,15 @@ body:not(:has(.page-hero, .isaias-hero)) .site-header:not(.is-solid){ background
   .footer-grid.no-brand > div:nth-child(2) .footer-links.footer-links-split{ justify-content:start; }
 }
 
-/* Phones: GL Brokers centered in the footer, a gold line running out to each side and fading away */
+/* Phones: logo and name on the left of the footer, a gold line running out to the right and fading away */
 @media (max-width: 760px){
-  .footer-top{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:0; }
-  .footer-top .brand{ grid-column:2; grid-row:1; justify-self:center; }
+  .footer-top{ display:grid; grid-template-columns:auto 1fr; align-items:center; gap:0; }
+  .footer-top .brand{ grid-column:1; grid-row:1; justify-self:start; }
   .footer-rule{ display:contents; }
   .footer-star{ display:none; }
   .footer-rule::before, .footer-rule::after{ content:""; height:1px; align-self:center; grid-row:1; }
-  .footer-rule::before{ grid-column:1; margin-right:16px; background:linear-gradient(90deg, rgba(240,211,143,0), rgba(240,211,143,.55) 75%, rgba(240,211,143,.3)); }
-  .footer-rule::after{ grid-column:3; margin-left:16px; background:linear-gradient(90deg, rgba(240,211,143,.3), rgba(240,211,143,.55) 25%, rgba(240,211,143,0)); }
+  .footer-rule::before{ display:none; }
+  .footer-rule::after{ grid-column:2; margin-left:16px; background:linear-gradient(90deg, rgba(240,211,143,.3), rgba(240,211,143,.55) 25%, rgba(240,211,143,0)); }
 }
 
 /* Desktop footer: the "B" in Brokers sits centered over the "C" in COMPANY (the logo hangs left
