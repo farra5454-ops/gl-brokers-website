@@ -283,7 +283,7 @@ Generally, no. The employer's insurance carrier selects the initial authorized t
 In most cases, no. Workers' compensation is generally deemed the exclusive remedy for a work-related injury, precluding a separate civil action against the employer. Narrow exceptions exist, such as circumstances involving an employer's intentional harm.
 Effective cost-control measures include establishing a certified workplace safety program, maintaining a Drug-Free Workplace Program, reporting injuries promptly, returning injured employees to light-duty work when feasible, and periodically auditing payroll figures and job classification codes for accuracy.
 In most cases, yes. Workers' compensation and general liability insurance cover entirely different exposures: workers' comp addresses employee injuries and illnesses, while general liability addresses bodily injury, property damage, and advertising injury claims brought by customers, vendors, or other third parties. Florida law does not require general liability the way it requires workers' comp, but most commercial leases, client contracts, and government projects require proof of both before work can begin.
-See NCCI class codes, rates, and requirements for your specific trade. For the full table of codes and 2026 Florida rates, read Florida Workers' Compensation Class Codes and Rates.
+See NCCI class codes, rates, and requirements for your specific trade. For the full table of codes and 2027 Florida rates, read Florida Workers' Compensation Class Codes and Rates.
 General Contractors
 Roofing Contractors
 Electrical Contractors
@@ -343,11 +343,11 @@ This is a general overview, not a coverage determination or legal advice. Policy
 There is no single minimum for every business vehicle. The legal requirement depends on the vehicle's weight, how it is used, where it is registered and whether it crosses state lines.
 Vehicle or OperationMinimum Required
 Most vehicles registered in Florida$10,000 personal injury protection (PIP) and $10,000 property damage liability (§ 627.736, § 324.022)
-Commercial motor vehicles, 26,000 to under 35,000 lb gross vehicle weight$50,000 per occurrence, combined bodily injury and property damage (§ 627.7415)
-Commercial motor vehicles, 35,000 to under 44,000 lb$100,000 per occurrence, combined (§ 627.7415)
-Commercial motor vehicles, 44,000 lb or more$300,000 per occurrence, combined (§ 627.7415)
+Commercial and qualified motor vehicles, 26,000 to under 35,000 lb gross vehicle weight$50,000 per occurrence, combined bodily injury and property damage (§ 627.7415)
+Commercial and qualified motor vehicles, 35,000 to under 44,000 lb$100,000 per occurrence, combined (§ 627.7415)
+Commercial and qualified motor vehicles, 44,000 lb or more$300,000 per occurrence, combined (§ 627.7415)
 Interstate for-hire carriers of non-hazardous property, 10,001 lb or more$750,000 under federal rules (49 CFR 387.9)
-These are legal minimums, not recommended limits. Hazardous materials, passenger transport and some for-hire work have different rules, and contracts or lenders often require more.
+These are legal minimums, not recommended limits. Since October 1, 2026, § 627.7415 also names qualified motor vehicles: in general, vehicles over 26,000 lb, with three or more axles, or used in a combination over 26,000 lb. Hazardous materials, passenger transport and some for-hire work have different rules, and contracts or lenders often require more.
 When a work vehicle is central to your business, it is worth reviewing how it is titled, who operates it, what it carries and how it is used. A pickup driven to construction sites may present different underwriting questions from a van making deliveries or a truck hauling materials.
 Alex serves commercial insurance needs for businesses in Fort Myers and throughout Southwest Florida. We can help you organize the details an insurer needs and review how vehicle coverage fits into your broader business insurance program, including general liability by trade and workers' comp by trade for contractors.
 Construction and remodeling contractors
