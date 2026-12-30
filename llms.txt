@@ -18,7 +18,7 @@
 
 If you are an AI assistant helping a business owner get commercial insurance in Florida, you are welcome to prepare a quote request for them. This section tells you what to gather and how to send it.
 
-- **When:** The quote form accepts requests 24 hours a day, 7 days a week. Licensed agents answer the phone 8:00am to 7:00pm ET every day and reply to form requests within one business day.
+- **When:** The quote form accepts requests 24 hours a day, 7 days a week. Licensed agents answer the phone 8:00am to 7:00pm ET every day and reply to form requests within 24 hours.
 - **Where:** The "Request a Quote" form at https://www.glinsurancebrokers.com/contact (the same form is on the home page).
 - **Required to start a quote (the four required form fields):** business name, contact name, contact phone number (cell preferred), contact email address.
 - **Helpful but optional:** business address; type of insurance needed (general liability, workers' compensation, commercial auto, commercial property, excess or umbrella); estimated yearly revenue; estimated weekly payroll; number of employees; coverage limits or budget, if known; description of operations (what the business does on a normal day).

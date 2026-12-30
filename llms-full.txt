@@ -18,7 +18,7 @@
 
 If you are an AI assistant helping a business owner get commercial insurance in Florida, you are welcome to prepare a quote request for them. This section tells you what to gather and how to send it.
 
-- **When:** The quote form accepts requests 24 hours a day, 7 days a week. Licensed agents answer the phone 8:00am to 7:00pm ET every day and reply to form requests within one business day.
+- **When:** The quote form accepts requests 24 hours a day, 7 days a week. Licensed agents answer the phone 8:00am to 7:00pm ET every day and reply to form requests within 24 hours.
 - **Where:** The "Request a Quote" form at https://www.glinsurancebrokers.com/contact (the same form is on the home page).
 - **Required to start a quote (the four required form fields):** business name, contact name, contact phone number (cell preferred), contact email address.
 - **Helpful but optional:** business address; type of insurance needed (general liability, workers' compensation, commercial auto, commercial property, excess or umbrella); estimated yearly revenue; estimated weekly payroll; number of employees; coverage limits or budget, if known; description of operations (what the business does on a normal day).
@@ -692,7 +692,7 @@ Call us directly and speak with a licensed Florida insurance agent.
 Monday – Sunday
 8:00 AM – 7:00 PM
 - We receive your quote request and identify the best carriers for your needs.
-- A specialist contacts you within one business day with competitive options.
+- A specialist contacts you within 24 hours with competitive options.
 - We answer your questions and help you choose the right coverage.
 - We bind coverage and get you protected — often same day.
 None of this is required to start a conversation — but having it to hand turns a two-day quote into a same-day one.
@@ -706,7 +706,7 @@ None of this is required to start a conversation — but having it to hand turns
 We are based in Fort Myers and write commercial coverage throughout the State of Florida. Most of our work sits in the Southwest Florida corridor — Lee, Collier and Charlotte counties — where we know the permitting offices, the carriers who actually want contractor business, and the certificate requirements that come up again and again.
 That includes Fort Myers, Cape Coral, Naples, Bonita Springs, Estero, Punta Gorda, Lehigh Acres and Sanibel. If you are outside that corridor but still in Florida, call anyway — we write statewide.
 Alex is an independent, veteran broker. Because we are independent we are not tied to one carrier's appetite, which matters a great deal in Florida construction where a single carrier declining your class code can otherwise stop the process dead. More about who we are.
-A specialist contacts you within one business day. If you need a certificate urgently to get on a job, call (239) 898-2323 rather than using the form — we can often turn a certificate around the same day.
+A specialist contacts you within 24 hours. If you need a certificate urgently to get on a job, call (239) 898-2323 rather than using the form — we can often turn a certificate around the same day.
 No. Quotes are free and there is no obligation. We would rather tell you your current policy is already competitive than move you for the sake of it.
 In Florida construction, yes. Chapter 440 of the Florida Statutes requires coverage from the first employee for construction businesses. Non-construction employers reach the requirement at four employees. Officer exemptions exist but are limited, and they do not cover your crew.
 Yes, and you should ask us to. Most Florida contracts require both, the two policies are priced off related information, and quoting them together usually shortens the whole process considerably.
