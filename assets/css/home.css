@@ -160,6 +160,7 @@ h2 em, h1 em { font-style: italic; color: var(--gold); }
 .marquee-set img { height: 34px; width: auto; }
 .marquee-set img.tall { height: 46px; }
 .marquee-set img.thin { height: 24px; }
+.marquee-set img[src$="alexander-farr.png"] { height: 42.5px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- Split section heads ---------- */
